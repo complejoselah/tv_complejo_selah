@@ -1,0 +1,60 @@
+name: Mantener enlaces de Selah
+
+on:
+  schedule:
+    - cron: '17 * * * *'
+    - cron: '47 3 * * *'
+  workflow_dispatch:
+    inputs:
+      scope:
+        description: 'Alcance de la revisión'
+        type: choice
+        options: [live, all]
+        default: live
+      limit:
+        description: 'Máximo de entradas (25 para prueba breve)'
+        type: choice
+        options: ['25', '2800']
+        default: '2800'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: selah-catalog
+  cancel-in-progress: false
+
+jobs:
+  maintain:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validar monitor y recuperación del reproductor
+        run: |
+          python -m unittest discover -s tools -p 'test_monitor_streams.py' -v
+          node tools/test_stream_resilience.cjs
+      - name: Comprobar y reparar fuentes
+        env:
+          SELECTED_SCOPE: ${{ inputs.scope }}
+          EVENT_SCHEDULE: ${{ github.event.schedule }}
+          SELECTED_LIMIT: ${{ inputs.limit }}
+        run: |
+          scope="${SELECTED_SCOPE:-live}"
+          if [ "$EVENT_SCHEDULE" = '47 3 * * *' ]; then scope=all; fi
+          python tools/monitor_streams.py --scope "$scope" --apply --limit "${SELECTED_LIMIT:-2800}" --budget 1000
+      - name: Publicar resultados sin sobrescribir cambios simultáneos
+        run: |
+          git add config/channels.json config/stream-health.json config/stream-report.json
+          if ! git diff --cached --quiet; then
+            git config user.name 'selah-bot'
+            git config user.email 'bot@users.noreply.github.com'
+            git commit -m 'auto: comprobar y recuperar fuentes de Selah'
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi

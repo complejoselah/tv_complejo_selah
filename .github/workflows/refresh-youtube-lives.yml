@@ -11,8 +11,8 @@ permissions:
   contents: write
 
 concurrency:
-  group: refresh-youtube
-  cancel-in-progress: true
+  group: selah-catalog
+  cancel-in-progress: false
 
 jobs:
   refresh:
@@ -35,3 +35,4 @@ jobs:
           else
             echo "Sin cambios."
           fi
+
