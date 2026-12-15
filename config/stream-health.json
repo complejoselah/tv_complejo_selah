@@ -3,156 +3,5388 @@
     "tv:Telefe.ar": {
       "urlHash": "b2c5e58e1a00659a174b410c",
       "status": "hls_ok",
-      "checkedAt": "2026-12-15T01:55:29+00:00",
+      "checkedAt": "2026-12-15T21:55:01+00:00",
       "failures": 0
     },
     "tv:ElTrece.ar": {
       "urlHash": "80efe2afe3d22689fa6f0dd2",
       "status": "hls_ok",
-      "checkedAt": "2026-12-15T01:55:29+00:00",
+      "checkedAt": "2026-12-15T21:55:01+00:00",
       "failures": 0
     },
     "tv:AmericaTV.ar": {
       "urlHash": "dfb2bfe4962656d85d754874",
       "status": "unverifiable",
-      "checkedAt": "2026-12-15T01:55:29+00:00",
+      "checkedAt": "2026-12-15T21:55:02+00:00",
       "failures": 0
     },
     "tv:TVPublica.ar": {
       "urlHash": "3a690352373d5c8bb5f81733",
       "status": "unverifiable",
-      "checkedAt": "2026-12-15T01:55:29+00:00",
+      "checkedAt": "2026-12-15T21:55:02+00:00",
       "failures": 0
     },
     "tv:TN.ar": {
       "urlHash": "fca968b5ee885a4e25815a46",
       "status": "hls_ok",
-      "checkedAt": "2026-12-15T01:55:29+00:00",
+      "checkedAt": "2026-12-15T21:55:02+00:00",
       "failures": 0
     },
     "tv:A24.ar": {
       "urlHash": "a0705a2172f8b567ea0b43e7",
       "status": "unverifiable",
-      "checkedAt": "2026-12-15T01:55:29+00:00",
+      "checkedAt": "2026-12-15T21:55:02+00:00",
       "failures": 0
     },
     "tv:Canal26.ar": {
       "urlHash": "7ecfd14bf844e7a4144e650c",
       "status": "hls_ok",
-      "checkedAt": "2026-12-15T01:55:29+00:00",
+      "checkedAt": "2026-12-15T21:55:02+00:00",
       "failures": 0
     },
     "tv:ESPNPremium.ar": {
       "urlHash": "463022afb3013357e561e812",
       "status": "hls_ok",
-      "checkedAt": "2026-12-15T01:55:29+00:00",
+      "checkedAt": "2026-12-15T21:55:02+00:00",
       "failures": 0
     },
     "tv:TyCSportsFan.ar": {
       "urlHash": "20ec4a4ef1f189091a9be01a",
       "status": "hls_ok",
-      "checkedAt": "2026-12-15T01:55:29+00:00",
+      "checkedAt": "2026-12-15T21:55:07+00:00",
       "failures": 0
     },
     "tv:247CanaldeNoticias.ar": {
       "urlHash": "1269b3957dab9a86f72ec36c",
       "status": "hls_ok",
-      "checkedAt": "2026-12-15T01:55:29+00:00",
+      "checkedAt": "2026-12-15T21:55:07+00:00",
       "failures": 0
     },
     "tv:5tv.ar": {
       "urlHash": "9a49a9b9d24e62ccab00bca6",
-      "status": "network_error",
-      "checkedAt": "2026-12-15T01:55:29+00:00",
-      "failures": 1
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:55:07+00:00",
+      "failures": 0
     },
     "tv:ABTVBariloche.ar": {
       "urlHash": "cc9c9ba0139c1e8f3d165b56",
       "status": "hls_ok",
-      "checkedAt": "2026-12-15T01:55:30+00:00",
+      "checkedAt": "2026-12-15T21:55:07+00:00",
       "failures": 0
     },
     "tv:AgrotendenciaTV.cr": {
       "urlHash": "53493faeceafece3f589769a",
       "status": "hls_ok",
-      "checkedAt": "2026-12-15T01:55:31+00:00",
+      "checkedAt": "2026-12-15T21:55:07+00:00",
       "failures": 0
     },
     "tv:AiredeSantaFe.ar": {
       "urlHash": "705bb0c21b78009750359932",
       "status": "hls_ok",
-      "checkedAt": "2026-12-15T01:55:31+00:00",
+      "checkedAt": "2026-12-15T21:55:07+00:00",
       "failures": 0
     },
     "tv:AlternaTV.ar": {
       "urlHash": "1b5a6bb0279e69e608c769fd",
       "status": "hls_ok",
-      "checkedAt": "2026-12-15T01:55:31+00:00",
+      "checkedAt": "2026-12-15T21:55:07+00:00",
       "failures": 0
     },
     "tv:AnimeZoneTV.do": {
       "urlHash": "21031b2a22d6951396f1ca95",
       "status": "hls_ok",
-      "checkedAt": "2026-12-15T01:55:31+00:00",
+      "checkedAt": "2026-12-15T21:55:07+00:00",
       "failures": 0
     },
     "tv:ArgentinisimaSatelital.ar": {
       "urlHash": "b209f39bf57615f0d89266e4",
       "status": "hls_ok",
-      "checkedAt": "2026-12-15T01:55:36+00:00",
+      "checkedAt": "2026-12-15T21:55:07+00:00",
       "failures": 0
     },
     "tv:AXN.ar": {
       "urlHash": "16d843aebaa79bed8e2df119",
       "status": "hls_ok",
-      "checkedAt": "2026-12-15T01:55:36+00:00",
+      "checkedAt": "2026-12-15T21:55:07+00:00",
       "failures": 0
     },
     "tv:AzaharesRadiovisualMultimedia.ar": {
       "urlHash": "8a3808bddc432197bfb49185",
       "status": "hls_ok",
-      "checkedAt": "2026-12-15T01:55:36+00:00",
+      "checkedAt": "2026-12-15T21:55:07+00:00",
       "failures": 0
     },
     "tv:BeatsRadio.ar": {
       "urlHash": "8383028a0e21d16f809f73a7",
       "status": "hls_ok",
-      "checkedAt": "2026-12-15T01:55:36+00:00",
+      "checkedAt": "2026-12-15T21:55:07+00:00",
       "failures": 0
     },
     "tv:BragadoTV.ar": {
       "urlHash": "26e93b42a009e80fe1226ef5",
       "status": "hls_ok",
-      "checkedAt": "2026-12-15T01:55:36+00:00",
+      "checkedAt": "2026-12-15T21:55:08+00:00",
       "failures": 0
     },
     "tv:BVC.ar": {
       "urlHash": "1b8540dec87ffede6123d212",
       "status": "hls_ok",
-      "checkedAt": "2026-12-15T01:55:36+00:00",
+      "checkedAt": "2026-12-15T21:55:08+00:00",
       "failures": 0
     },
     "tv:CableImagenArmstrong.ar": {
       "urlHash": "df60daf397d5ecb914bd3a89",
       "status": "hls_ok",
-      "checkedAt": "2026-12-15T01:55:36+00:00",
+      "checkedAt": "2026-12-15T21:55:08+00:00",
       "failures": 0
     },
     "tv:Cadena103TV.ar": {
       "urlHash": "c0364b90cb34d4c28419a554",
       "status": "hls_ok",
-      "checkedAt": "2026-12-15T01:55:36+00:00",
+      "checkedAt": "2026-12-15T21:55:09+00:00",
       "failures": 0
     },
     "tv:Canal10Goya.ar": {
       "urlHash": "edcfe98e1b738958dc37629c",
       "status": "hls_ok",
-      "checkedAt": "2026-12-15T01:55:36+00:00",
+      "checkedAt": "2026-12-15T21:55:11+00:00",
+      "failures": 0
+    },
+    "tv:Canal11delaCosta.ar": {
+      "urlHash": "d294d70697d3747a3ba7b090",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:48:35+00:00",
+      "failures": 0
+    },
+    "tv:Canal11Machagai.ar": {
+      "urlHash": "f8bbf5968504452dd1c472d9",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:48:35+00:00",
+      "failures": 0
+    },
+    "tv:Canal12VenadoTuerto.ar": {
+      "urlHash": "f2b7b7599c96266554056e0c",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:48:35+00:00",
+      "failures": 0
+    },
+    "tv:Canal13Jujuy.ar": {
+      "urlHash": "1bd9dc216fa6589bae0a7cdf",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:48:35+00:00",
+      "failures": 0
+    },
+    "tv:Canal13LaRioja.ar": {
+      "urlHash": "e989b71c3868acfd8b8a1fed",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:48:35+00:00",
+      "failures": 0
+    },
+    "tv:Canal2Gualeguay.ar": {
+      "urlHash": "1dcd84386ad53738559ab905",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:48:35+00:00",
+      "failures": 0
+    },
+    "tv:Canal2MardelPlata.ar": {
+      "urlHash": "6e5d2faa07badeb5e55e9bbd",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:48:35+00:00",
+      "failures": 0
+    },
+    "tv:Canal2Misiones.ar": {
+      "urlHash": "e1100b2cc7760a0f05fa4856",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:48:35+00:00",
+      "failures": 0
+    },
+    "tv:Canal2NexTVRafaela.ar": {
+      "urlHash": "3f231a1d0836cdec6d53a2b6",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:48:36+00:00",
+      "failures": 0
+    },
+    "tv:Canal20VillaMaria.ar": {
+      "urlHash": "e83ffebc9676aa2cda47077c",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:48:36+00:00",
+      "failures": 0
+    },
+    "tv:Canal21TV.ar": {
+      "urlHash": "9bea7125238ec92eb087262a",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:48:36+00:00",
+      "failures": 0
+    },
+    "tv:Canal22.ar": {
+      "urlHash": "2781473cbec57efebcecfb1e",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:48:36+00:00",
+      "failures": 0
+    },
+    "tv:Canal3Arroyito.ar": {
+      "urlHash": "6b8297b3e4431ac0e4034c65",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:48:36+00:00",
+      "failures": 0
+    },
+    "tv:Canal3Formosa.ar": {
+      "urlHash": "47c0fc9beb06b0a0be3ac151",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:48:36+00:00",
+      "failures": 0
+    },
+    "tv:Canal3LaPampa.ar": {
+      "urlHash": "302eeb0876b60ce38b27fa86",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:48:36+00:00",
+      "failures": 0
+    },
+    "tv:Canal3LasHeras.ar": {
+      "urlHash": "d5c4b2409cfe8db5e068e7c8",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:48:37+00:00",
+      "failures": 0
+    },
+    "tv:Canal3Tacural.ar": {
+      "urlHash": "b50bb8f6f4b0e6ed15e7f120",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:48:41+00:00",
+      "failures": 0
+    },
+    "tv:Canal34SanJuan.ar": {
+      "urlHash": "ca42174d8b75392e591eeadf",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:48:41+00:00",
+      "failures": 0
+    },
+    "tv:Canal4Esquel.ar": {
+      "urlHash": "efa447bcd8c8a237707a10c3",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:48:41+00:00",
+      "failures": 0
+    },
+    "tv:Canal4Posadas.ar": {
+      "urlHash": "d1119b540fc252c0f386bf10",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:48:41+00:00",
+      "failures": 0
+    },
+    "tv:Canal4SanJuan.ar": {
+      "urlHash": "7ec909048ee8e3890967fc89",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:48:41+00:00",
+      "failures": 0
+    },
+    "tv:Canal4Teleaire.ar": {
+      "urlHash": "d7ecd261bd3509d60c5f31dc",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:48:41+00:00",
+      "failures": 0
+    },
+    "tv:Canal4VillaDolores.ar": {
+      "urlHash": "2dfbd5c0e0d13a8ac179ad6c",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:48:41+00:00",
+      "failures": 0
+    },
+    "tv:Canal5DelPueblo.ar": {
+      "urlHash": "fb5885dc84a2e8bd9f32589d",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:48:41+00:00",
+      "failures": 0
+    },
+    "tv:Canal5SantaFe.ar": {
+      "urlHash": "d12356c374e6bd67b81699b2",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:48:42+00:00",
+      "failures": 0
+    },
+    "tv:Canal50Morteros.ar": {
+      "urlHash": "8cb7f42fd518d2683b05206b",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:48:42+00:00",
+      "failures": 0
+    },
+    "tv:Canal6Posadas.ar": {
+      "urlHash": "3d0991f5672ab1c7d276b385",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:48:43+00:00",
+      "failures": 1
+    },
+    "tv:Canal7Jujuy.ar": {
+      "urlHash": "ecbc5eb9fed3fdead986490c",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:48:43+00:00",
+      "failures": 0
+    },
+    "tv:Canal7Salta.ar": {
+      "urlHash": "072246f6e13a204436de58ac",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:48:43+00:00",
+      "failures": 0
+    },
+    "tv:Canal7TV.ar": {
+      "urlHash": "bda88b4546c89fa15bbfd3d4",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:48:43+00:00",
+      "failures": 0
+    },
+    "tv:Canal79LaCosta.ar": {
+      "urlHash": "0a1ecb7795c1ca3de42e695d",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:48:44+00:00",
+      "failures": 0
+    },
+    "tv:Canal79MardelPlata.ar": {
+      "urlHash": "4f529886264e17ad38f911ea",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:48:44+00:00",
+      "failures": 0
+    },
+    "tv:Canal79Puan.ar": {
+      "urlHash": "81300ae0a72ebefe0aea1506",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:48:46+00:00",
+      "failures": 0
+    },
+    "tv:Canal79VillaMaza.ar": {
+      "urlHash": "ff2b7e4592138f4c8285ccd6",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:48:46+00:00",
+      "failures": 0
+    },
+    "tv:Canal8MardelPlata.ar": {
+      "urlHash": "b3ebddf2ccdfd8c63d8053d7",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:48:46+00:00",
+      "failures": 0
+    },
+    "tv:Canal9Link.ar": {
+      "urlHash": "cc40f321330782f01a93e0da",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:48:46+00:00",
+      "failures": 0
+    },
+    "tv:Canal9RioCuarto.ar": {
+      "urlHash": "6a4bc76e51498a0093bb9fbb",
+      "status": "http_error",
+      "checkedAt": "2026-12-15T21:48:46+00:00",
+      "failures": 1
+    },
+    "tv:Canal99Miramar.ar": {
+      "urlHash": "09869009010e5a01435ed231",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:48:46+00:00",
+      "failures": 0
+    },
+    "tv:CanalE.ar": {
+      "urlHash": "2c5b744f0588a4e7141aa99b",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:48:46+00:00",
+      "failures": 0
+    },
+    "tv:CanalOrbe21.ar": {
+      "urlHash": "acf3e5c6bb38243a55998400",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:48:46+00:00",
+      "failures": 0
+    },
+    "tv:CanalProvincial.ar": {
+      "urlHash": "1e603d7930cf6569461da181",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:48:46+00:00",
+      "failures": 0
+    },
+    "tv:CanalSantaMaria.ar": {
+      "urlHash": "c48e6941a8b4185a1d665b2d",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:48:47+00:00",
+      "failures": 0
+    },
+    "tv:CanalShowsport.ar": {
+      "urlHash": "0ac64e1347a2d064d942b19f",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:48:47+00:00",
+      "failures": 0
+    },
+    "tv:CanalTDC.ar": {
+      "urlHash": "b1291228be07b3efe17977b7",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:48:47+00:00",
+      "failures": 0
+    },
+    "tv:CanalUniversidad.ar": {
+      "urlHash": "af79236198dd6e6d298a35e3",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:48:47+00:00",
+      "failures": 0
+    },
+    "tv:CatamarcaTV.ar": {
+      "urlHash": "d724d8fa2b1ef5dd50ff9b0c",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:48:47+00:00",
+      "failures": 0
+    },
+    "tv:CeltaTV.ar": {
+      "urlHash": "c16df5e787100d244f0b6e63",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:48:47+00:00",
+      "failures": 0
+    },
+    "tv:ChacoTV.ar": {
+      "urlHash": "eabfbe8c6f88e655c9a66359",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:48:48+00:00",
+      "failures": 0
+    },
+    "tv:chacotv720pnot247": {
+      "urlHash": "eabfbe8c6f88e655c9a66359",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:48:53+00:00",
+      "failures": 0
+    },
+    "tv:ChacraTV.ar": {
+      "urlHash": "3dc5b98f41964441a6ad2a57",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:48:53+00:00",
+      "failures": 0
+    },
+    "tv:ChamameTV.ar": {
+      "urlHash": "5ca198c11377a4598e90431a",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:48:53+00:00",
+      "failures": 0
+    },
+    "tv:CincoTV.ar": {
+      "urlHash": "6c589025c5db4998127bc088",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:48:53+00:00",
+      "failures": 0
+    },
+    "tv:Cinemax.ar": {
+      "urlHash": "526d089f658f914ed5414136",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:48:53+00:00",
+      "failures": 0
+    },
+    "tv:CiudadMagazine.ar": {
+      "urlHash": "d26e242d4983946fb44dba49",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:48:53+00:00",
+      "failures": 0
+    },
+    "tv:CiudadTVResistencia.ar": {
+      "urlHash": "5b8a3f5959979c36cfb44e1f",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:48:53+00:00",
+      "failures": 0
+    },
+    "tv:CNMNoticias.ar": {
+      "urlHash": "5e5980bd015ea0e79420da61",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:48:53+00:00",
+      "failures": 0
+    },
+    "tv:CorreaRadiovision.ar": {
+      "urlHash": "f5361171883c7f93cc34eff1",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:48:54+00:00",
+      "failures": 0
+    },
+    "tv:CorrientesTV.ar": {
+      "urlHash": "84e5fa337b7c1b1c950b16e6",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:48:54+00:00",
+      "failures": 1
+    },
+    "tv:CosmosTv.ar": {
+      "urlHash": "a2ca23f7ef06527ec0010faf",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:48:54+00:00",
+      "failures": 0
+    },
+    "tv:CumbiaMix.ar": {
+      "urlHash": "9f7e935f084b94b6e3e28437",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:48:54+00:00",
+      "failures": 0
+    },
+    "tv:DiscoveryChannel.ar": {
+      "urlHash": "9a354baffd3dc7036f1f5d4b",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:48:54+00:00",
+      "failures": 0
+    },
+    "tv:DisneyChannelLatinAmerica.ar": {
+      "urlHash": "07fbda16aac86a10c6b53833",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:48:54+00:00",
+      "failures": 0
+    },
+    "tv:DisneyJrLatinAmerica.ar": {
+      "urlHash": "660a444fb33d068c3270f9e9",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:48:55+00:00",
+      "failures": 0
+    },
+    "tv:DWEspanol.de": {
+      "urlHash": "fff52e2bd2082b86c7d5aa40",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:48:55+00:00",
+      "failures": 0
+    },
+    "tv:EcoTV.ar": {
+      "urlHash": "ef45707a8e90181811b44a31",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:48:58+00:00",
+      "failures": 0
+    },
+    "tv:ElGourmet.ar": {
+      "urlHash": "3eac4d9b698ac30a885ab99a",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:48:58+00:00",
+      "failures": 0
+    },
+    "tv:ElTreceInternacionalLatinAmerica.ar": {
+      "urlHash": "f99c9ee4292875bdcff3d811",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:48:58+00:00",
+      "failures": 0
+    },
+    "tv:EuropaEuropa.ar": {
+      "urlHash": "d158735bd708abfeac352a24",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:48:58+00:00",
+      "failures": 0
+    },
+    "tv:EWTNEspanaLatinAmerica.us": {
+      "urlHash": "4bcc0317326c7380fdf110c5",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:48:58+00:00",
+      "failures": 0
+    },
+    "tv:FilmArts.ar": {
+      "urlHash": "a4e6a489ff4d5bc47ed29b6f",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:48:58+00:00",
+      "failures": 0
+    },
+    "tv:FolcloreandoTV.ar": {
+      "urlHash": "ec3a6a7ab97edf5ef63894a8",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:48:58+00:00",
+      "failures": 0
+    },
+    "tv:FMTV.us": {
+      "urlHash": "685b1ae13e27e6d802626f4d",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:48:58+00:00",
+      "failures": 0
+    },
+    "tv:GarageTVLatinAmerica.ar": {
+      "urlHash": "b06f1ffac96a94ef4604f24c",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:48:59+00:00",
+      "failures": 0
+    },
+    "tv:ItelTVCanal2.ar": {
+      "urlHash": "53121a1a593ec14f0876842e",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:48:59+00:00",
+      "failures": 0
+    },
+    "tv:KanalDDrama.tr": {
+      "urlHash": "8d7c0c6d5ece57b5298eae52",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:48:59+00:00",
+      "failures": 0
+    },
+    "tv:KpopMix.ar": {
+      "urlHash": "dce1454903beed4f2e131304",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:00+00:00",
+      "failures": 0
+    },
+    "tv:La100.ar": {
+      "urlHash": "8dee1d6e4415afdf4708976a",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:00+00:00",
+      "failures": 0
+    },
+    "tv:LAMIL35TV.ar": {
+      "urlHash": "a08e3c85fe850746b87aabac",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:01+00:00",
+      "failures": 0
+    },
+    "tv:LitusTV.ar": {
+      "urlHash": "283ed743ea6990fa415e3677",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:01+00:00",
+      "failures": 0
+    },
+    "tv:MercurioNoticias.ar": {
+      "urlHash": "cb9fd5756087c1a44dbd4a17",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:01+00:00",
+      "failures": 0
+    },
+    "tv:MetroTV.ar": {
+      "urlHash": "ffdff264784d29a3af10c807",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:02+00:00",
+      "failures": 0
+    },
+    "tv:MisionesCuatro.ar": {
+      "urlHash": "cf93709ae3f729689293e6ec",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:02+00:00",
+      "failures": 0
+    },
+    "tv:MultivisionFederal.ar": {
+      "urlHash": "0410295b83f0895e73a1ac87",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:02+00:00",
+      "failures": 0
+    },
+    "tv:MasFM.ar": {
+      "urlHash": "8058e0987a5779fb33218520",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:02+00:00",
+      "failures": 0
+    },
+    "tv:NeoTV.ar": {
+      "urlHash": "167cc37cff5d09a540505022",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:02+00:00",
+      "failures": 0
+    },
+    "tv:NeoxTV.ar": {
+      "urlHash": "592ff510f3d47272e9f59649",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:02+00:00",
+      "failures": 0
+    },
+    "tv:nettv": {
+      "urlHash": "5077c3095a396f66d71e8207",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:02+00:00",
+      "failures": 0
+    },
+    "tv:NETTV.ar": {
+      "urlHash": "11cb07441d87d0897a91b328",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:02+00:00",
+      "failures": 0
+    },
+    "tv:NGFederal.ar": {
+      "urlHash": "4d8089797e6bcbe45a9ec800",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:03+00:00",
+      "failures": 0
+    },
+    "tv:PlimPlim.ar": {
+      "urlHash": "dc0d9c9ca6da1d08fed58ddf",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:03+00:00",
+      "failures": 0
+    },
+    "tv:PowerMaxRadioTV.ar": {
+      "urlHash": "b4173eb72a108390c4e8294f",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:03+00:00",
+      "failures": 0
+    },
+    "tv:PowerHD.ar": {
+      "urlHash": "71f5afe5b06d5fe354d0abf6",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:03+00:00",
+      "failures": 0
+    },
+    "tv:Primired.ar": {
+      "urlHash": "75d4c04d9a862db9ffab2ac3",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:03+00:00",
+      "failures": 0
+    },
+    "tv:QuanticaTV.ar": {
+      "urlHash": "340bdd8c6a12e62edae7da85",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:04+00:00",
+      "failures": 0
+    },
+    "tv:RadioConexionWebTV.ar": {
+      "urlHash": "f626a5bce7001bfdd151ff9f",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:04+00:00",
+      "failures": 0
+    },
+    "tv:RadioRealpolitik.ar": {
+      "urlHash": "717f42026707723945901d76",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:04+00:00",
+      "failures": 0
+    },
+    "tv:RadioTVNeuquen.ar": {
+      "urlHash": "5b2fee83a1fb9cb97c65bf51",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:07+00:00",
+      "failures": 0
+    },
+    "tv:RadioUP.ar": {
+      "urlHash": "bd4e67ac89edd95ba4574ee3",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:07+00:00",
+      "failures": 0
+    },
+    "tv:radio10": {
+      "urlHash": "5102993af699529570b31054",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:07+00:00",
+      "failures": 0
+    },
+    "tv:Radiocanal.ar": {
+      "urlHash": "e232cf3f4003a801cd60cff4",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:07+00:00",
+      "failures": 0
+    },
+    "tv:RCNMas.co": {
+      "urlHash": "a5dfe7cd3b2b63bf7b4e470f",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:07+00:00",
+      "failures": 0
+    },
+    "tv:Retroclub.ar": {
+      "urlHash": "d3eb711398a784db6a1f8c0c",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:07+00:00",
+      "failures": 0
+    },
+    "tv:RTN.ar": {
+      "urlHash": "28724906050eaf38ed29a872",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:07+00:00",
+      "failures": 0
+    },
+    "tv:SantaFeCanal.ar": {
+      "urlHash": "8137686f252acc8e7e891ded",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:49:07+00:00",
+      "failures": 0
+    },
+    "tv:SenillosaTV.ar": {
+      "urlHash": "82a5031b70e755d2c63f8bdc",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:07+00:00",
+      "failures": 0
+    },
+    "tv:SicardiTV.ar": {
+      "urlHash": "9255a1feaa902eb5e3577c35",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:07+00:00",
+      "failures": 0
+    },
+    "tv:SoliveTV.ar": {
+      "urlHash": "c395f958d34819d7e8e020a5",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:08+00:00",
+      "failures": 0
+    },
+    "tv:SomosLaPampa.ar": {
+      "urlHash": "9d072098063f9cddecce2e5f",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:08+00:00",
+      "failures": 0
+    },
+    "tv:SonyChannel.ar": {
+      "urlHash": "4ec729c92997c6ec90611656",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:08+00:00",
+      "failures": 0
+    },
+    "tv:Space.ar": {
+      "urlHash": "6e1966a7b7c2fbc133e337e9",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:08+00:00",
+      "failures": 0
+    },
+    "tv:StarChannel.ar": {
+      "urlHash": "981f4283c5e368a51445fb8a",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:09+00:00",
+      "failures": 0
+    },
+    "tv:StudioUniversal.ar": {
+      "urlHash": "b0f225e327429cc7b6ef7bee",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:09+00:00",
+      "failures": 0
+    },
+    "tv:T5Satelital.ar": {
+      "urlHash": "cb69ca45ff48334da075c06d",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:49:12+00:00",
+      "failures": 1
+    },
+    "tv:TelePosadas.ar": {
+      "urlHash": "d90eb9c800c70c2ed34b922e",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:49:12+00:00",
+      "failures": 1
+    },
+    "tv:TelefeInternacional.ar": {
+      "urlHash": "450247039adc94c8ecf4cc39",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:12+00:00",
+      "failures": 0
+    },
+    "tv:TelefeSalta.ar": {
+      "urlHash": "0d5c23f685f99aae1e1be432",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:12+00:00",
+      "failures": 0
+    },
+    "tv:TeleJunin.ar": {
+      "urlHash": "7d355764eb831b8036f63f52",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:12+00:00",
+      "failures": 0
+    },
+    "tv:Telemax.ar": {
+      "urlHash": "81b1987860afb769aff68744",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:12+00:00",
+      "failures": 0
+    },
+    "tv:TRU.ar": {
+      "urlHash": "588808aa710beb52b1d47bc9",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:12+00:00",
+      "failures": 0
+    },
+    "tv:TelpinTVCanal2HD.ar": {
+      "urlHash": "b41b7652dfc9809521bf2d36",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:12+00:00",
+      "failures": 0
+    },
+    "tv:Tevex.cl": {
+      "urlHash": "44fc1dc774e011dea252c2f8",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:13+00:00",
+      "failures": 0
+    },
+    "tv:TIVTelevision.ar": {
+      "urlHash": "2c9e1cd5abe8963ba1970c54",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:13+00:00",
+      "failures": 0
+    },
+    "tv:TNT.ar": {
+      "urlHash": "9de212410f11c464c7c3faca",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:13+00:00",
+      "failures": 0
+    },
+    "tv:TNTSeries.ar": {
+      "urlHash": "ec6a0c81c69e7b03099d2cf7",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:14+00:00",
+      "failures": 0
+    },
+    "tv:TVCanal72.ar": {
+      "urlHash": "b286c2a306b4cfe08cb63e56",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:14+00:00",
+      "failures": 0
+    },
+    "tv:TVPublicaFueguina.ar": {
+      "urlHash": "0d0ec80a0bb6b846815f2785",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:14+00:00",
+      "failures": 0
+    },
+    "tv:TVPublicaMarcosPaz.ar": {
+      "urlHash": "f412fad489d631f48344db96",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:14+00:00",
+      "failures": 0
+    },
+    "tv:Uniteve.ar": {
+      "urlHash": "83524b3b8b671c7c68f21b3b",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:15+00:00",
+      "failures": 0
+    },
+    "tv:UniversalTV.ar": {
+      "urlHash": "618a0214337f79c91e23ab69",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:18+00:00",
+      "failures": 0
+    },
+    "tv:UrbanMix.ar": {
+      "urlHash": "4e063a652235c5bc2ba993c7",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:18+00:00",
+      "failures": 0
+    },
+    "tv:VenevisionInternacional.ve": {
+      "urlHash": "723ded00a59ef182451013e9",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:18+00:00",
+      "failures": 0
+    },
+    "tv:VillaManteroTV.ar": {
+      "urlHash": "117bcf3c18287ca221bb1036",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:18+00:00",
+      "failures": 0
+    },
+    "tv:VIVETV.ar": {
+      "urlHash": "4297fe71f7bf613a9428b94e",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:18+00:00",
+      "failures": 0
+    },
+    "tv:XtremaAccion.ar": {
+      "urlHash": "0049e1c3dded1f07df48603c",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:18+00:00",
+      "failures": 0
+    },
+    "tv:XtremaCartoons.ar": {
+      "urlHash": "a77637b3ea8c26653f494c24",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:18+00:00",
+      "failures": 0
+    },
+    "tv:XtremaCineClasico.ar": {
+      "urlHash": "292a192bc25a320b2f96b585",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:18+00:00",
+      "failures": 0
+    },
+    "tv:XtremaTerror.ar": {
+      "urlHash": "fcd67b7f831142b36396f839",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:19+00:00",
+      "failures": 0
+    },
+    "catalog:noticias-ar:el-nueve": {
+      "urlHash": "d2a7d7edca51ad158d34e685",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:49:19+00:00",
+      "failures": 0
+    },
+    "catalog:noticias-ar:c5n-en-vivo": {
+      "urlHash": "e4cd05ed8bc8472dc4d20d1c",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:49:19+00:00",
+      "failures": 0
+    },
+    "catalog:noticias-ar:cronica-en-vivo": {
+      "urlHash": "6e7ff48b4a9b8ac346428eda",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:49:19+00:00",
+      "failures": 0
+    },
+    "catalog:noticias-ar:ln-en-vivo": {
+      "urlHash": "60f9c1fbfa8b7e2cbcb31daa",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:49:19+00:00",
+      "failures": 0
+    },
+    "catalog:noticias-ar:espn": {
+      "urlHash": "9da2ee5863284210e96391fa",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:49:19+00:00",
+      "failures": 0
+    },
+    "catalog:noticias-ar:tyc-sports": {
+      "urlHash": "fb949b6e6487172480984a9c",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:49:19+00:00",
+      "failures": 0
+    },
+    "catalog:noticias-ar:iptv-espn2-argentina": {
+      "urlHash": "20b19f51513bc7bc3692fa41",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:49:19+00:00",
+      "failures": 0
+    },
+    "catalog:noticias-ar:ar-12-en-vivo": {
+      "urlHash": "683d37b07eecd0e230eae4be",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:49:22+00:00",
+      "failures": 0
+    },
+    "catalog:noticias-ar:tnt-sport": {
+      "urlHash": "3500a774ce028b3a6a123c45",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:49:22+00:00",
+      "failures": 0
+    },
+    "catalog:noticias-ar:directv-sports": {
+      "urlHash": "737152496624629cb4e368fe",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:49:22+00:00",
+      "failures": 0
+    },
+    "catalog:noticias-ar:fox-sports": {
+      "urlHash": "0f44fbfa3d70ece304c7705b",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:49:22+00:00",
+      "failures": 0
+    },
+    "catalog:noticias-ar:france-24-espanol-en-vivo": {
+      "urlHash": "9a75314c81e77fbb110c0bdf",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:49:22+00:00",
+      "failures": 0
+    },
+    "catalog:noticias-ar:euronews-espanol-en-vivo": {
+      "urlHash": "3a04dd49fd3674aaa3099408",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:49:22+00:00",
+      "failures": 0
+    },
+    "catalog:noticias-ar:nasa-youtube-oficial": {
+      "urlHash": "94294cae549b11356cdacc4b",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:49:22+00:00",
+      "failures": 0
+    },
+    "catalog:noticias-ar:africa-en-vivo": {
+      "urlHash": "925e74e197e5cfeab0724fbd",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:49:22+00:00",
+      "failures": 0
+    },
+    "catalog:noticias-ar:latina-tv": {
+      "urlHash": "6011f04a4bb387b153ba4bcc",
+      "status": "http_error",
+      "checkedAt": "2026-12-15T21:49:22+00:00",
+      "failures": 1
+    },
+    "catalog:noticias-ar:lofi-girl-musica": {
+      "urlHash": "73ba65da19763abdafe4aed5",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:49:22+00:00",
+      "failures": 0
+    },
+    "catalog:noticias-ar:lofi-boy-musica": {
+      "urlHash": "c2f892f564faaf9b539c81e3",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:49:22+00:00",
+      "failures": 0
+    },
+    "catalog:noticias-ar:chill-out-music": {
+      "urlHash": "bfc5097b0e42ffcdd1f76317",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:49:22+00:00",
+      "failures": 0
+    },
+    "catalog:deportes-canales:espn-deportes": {
+      "urlHash": "9da2ee5863284210e96391fa",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:49:22+00:00",
+      "failures": 0
+    },
+    "catalog:deportes-canales:tyc-sports-deportes": {
+      "urlHash": "fb949b6e6487172480984a9c",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:49:22+00:00",
+      "failures": 0
+    },
+    "catalog:deportes-canales:iptv-espn2-argentina-deportes": {
+      "urlHash": "20b19f51513bc7bc3692fa41",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:49:22+00:00",
+      "failures": 0
+    },
+    "catalog:deportes-canales:tnt-sport-deportes": {
+      "urlHash": "3500a774ce028b3a6a123c45",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:49:22+00:00",
+      "failures": 0
+    },
+    "catalog:deportes-canales:directv-sports-deportes": {
+      "urlHash": "737152496624629cb4e368fe",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:49:22+00:00",
+      "failures": 0
+    },
+    "catalog:deportes-canales:fox-sports-deportes": {
+      "urlHash": "0f44fbfa3d70ece304c7705b",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:49:22+00:00",
+      "failures": 0
+    },
+    "catalog:musica-relax:latina-tv-musica-relax": {
+      "urlHash": "6011f04a4bb387b153ba4bcc",
+      "status": "http_error",
+      "checkedAt": "2026-12-15T21:49:22+00:00",
+      "failures": 1
+    },
+    "catalog:musica-relax:radio-la-100-musica-relax": {
+      "urlHash": "8dee1d6e4415afdf4708976a",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:22+00:00",
+      "failures": 0
+    },
+    "catalog:musica-relax:lofi-girl-musica-musica-relax": {
+      "urlHash": "73ba65da19763abdafe4aed5",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:49:22+00:00",
+      "failures": 0
+    },
+    "catalog:musica-relax:lofi-boy-musica-musica-relax": {
+      "urlHash": "c2f892f564faaf9b539c81e3",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:49:22+00:00",
+      "failures": 0
+    },
+    "catalog:musica-relax:chill-out-music-musica-relax": {
+      "urlHash": "bfc5097b0e42ffcdd1f76317",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:49:22+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-musica:the-global-prayer-room-live": {
+      "urlHash": "d6ad51cc6a9a78875f003163",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:49:22+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-musica:la-biblia-en-cancion-live": {
+      "urlHash": "f7a0bdfb8395bc0c085f33c7",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:49:22+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-musica:alabanzas": {
+      "urlHash": "1b7e297a4038cc2da4dcd773",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:49:22+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:daretodreamnetwork-us": {
+      "urlHash": "b08a9ad846a45defb1cfb6b8",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:22+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:3abnenglish-us": {
+      "urlHash": "04976af53b6d38c47b97729a",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:22+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:3abnfrench-us": {
+      "urlHash": "c7512537f71cab3a48132b74",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:22+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:3abninternational-us": {
+      "urlHash": "ea4ade4795df138141ec07d6",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:22+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:3abnkids-us": {
+      "urlHash": "3e6d656b299f34b95a7cdb96",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:22+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:3abnlatino-us": {
+      "urlHash": "7045655db3ef66534a671b5b",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:22+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:3abnpraisehimmusicnetwork-us": {
+      "urlHash": "cccffa0ddcd273b52213b292",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:26+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:3abnproclaimnetwork-us": {
+      "urlHash": "ddc9ae2b0c32e3d0d9759194",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:26+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:3abntvuganda-ug": {
+      "urlHash": "c914ef0ebc61415edd091153",
+      "status": "timeout",
+      "checkedAt": "2026-12-15T21:49:26+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:4e-gr": {
+      "urlHash": "bd615bd3f8436482debcc2e8",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:26+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:a2ireligion-sn": {
+      "urlHash": "b947a2f7c4726f082fb0389a",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:26+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:arcanal-pa": {
+      "urlHash": "bc68c610fdf62b775fe49e8d",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:26+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:aastha-in": {
+      "urlHash": "65e6c5847d5e8bb833ae573a",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:49:26+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:aasthabhajan-in": {
+      "urlHash": "3452d10aedc52f14f0f504d8",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:26+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:abalfadhltv-ir": {
+      "urlHash": "09de5591ac7caf56bff1bfa8",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:49:26+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:abnafghanistan-us": {
+      "urlHash": "6b480740d8d8c7016b95140f",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:26+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:abnafrica-us": {
+      "urlHash": "3cf0b947e716638459997ed7",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:27+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:abnbiblemovieschannel-us": {
+      "urlHash": "c7571e93071d3da123de0b68",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:27+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:abnchina-us": {
+      "urlHash": "f357b53ef48324ff3fd127f7",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:27+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:abntvindia-us": {
+      "urlHash": "4e73b64e368228d0d0453f57",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:27+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:abnurdu-us": {
+      "urlHash": "ec28177ca271574db4b33ded",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:27+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:abnsat-iq": {
+      "urlHash": "78b9de434a465a3703e6ff71",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:28+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:actv-tg": {
+      "urlHash": "cf68aedcd847ba11753ac690",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:49:32+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:acnn-ng": {
+      "urlHash": "7321da79d73592292ada3948",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:49:32+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:activatv-hn-sd": {
+      "urlHash": "6e1537edd398e8a13c8caea6",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:32+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:actstv-uk": {
+      "urlHash": "12dbe4b8edea469d3c9e692b",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:49:32+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:adbtv-pt": {
+      "urlHash": "dca00e4ecc325b607de61468",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:49:32+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:adoramtv-do": {
+      "urlHash": "a8b1e861ebf73f2646b37ac2",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:49:32+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:africatv2-tz": {
+      "urlHash": "ed132cd27721fd99d6ca57b0",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:49:32+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:africatv3-ng": {
+      "urlHash": "338215b12bbed65046250fcd",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:49:32+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:aghapytv-eg": {
+      "urlHash": "d6be0ec06eff8d333a24fef3",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:32+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:ahlulbayttv-uk": {
+      "urlHash": "271892c7589c1084c8808cab",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:49:32+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:akaalchannel-uk": {
+      "urlHash": "bee621fc6ee91fb8bf750735",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:32+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:alehsaantv-pk": {
+      "urlHash": "0dbd47d32367a8a607a7a296",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:49:32+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:alhakikatv-jo": {
+      "urlHash": "34812694e84dccd9c0f722bc",
+      "status": "http_error",
+      "checkedAt": "2026-12-15T21:49:32+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:alhayattv-us-sd": {
+      "urlHash": "ae274bb6f3ba81c867faa82f",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:32+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:alhorreyatv-us": {
+      "urlHash": "f89326f7240eed687061f23e",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:32+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:almaalitv-kw": {
+      "urlHash": "1d9f825677ca7eb25e2d6706",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:49:32+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:almaareftv-qa": {
+      "urlHash": "df58fa07269af1b580f8bb4f",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:49:35+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:almouridiyyahtv-sn-sd": {
+      "urlHash": "56f988fc66c7b0b841136097",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:49:35+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:alquranalkareemtv-sa": {
+      "urlHash": "85ae08606f7221470e8011ab",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:49:35+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:alrafidaintv-tr": {
+      "urlHash": "72ec7dcbe81d508c8c40d571",
+      "status": "http_error",
+      "checkedAt": "2026-12-15T21:49:35+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:alresalah-sa": {
+      "urlHash": "7055349eae0e13c4172c87a0",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:49:35+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:alsunnahalnabawiyahtv-sa": {
+      "urlHash": "0ceac1f550d65cc7e37880d4",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:49:35+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:alwilayah-ir": {
+      "urlHash": "0b1dfb978dd4df323571780d",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:35+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:alaimmatv-iq": {
+      "urlHash": "eae33cf30609d1bcfd676df2",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:49:35+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:alfadytv-us": {
+      "urlHash": "eb6bf71a5b53e3314f2f0e84",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:35+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:alimantv-id": {
+      "urlHash": "99acb9a53721f91c7df01595",
+      "status": "invalid_media",
+      "checkedAt": "2026-12-15T21:49:35+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:aljawadaintv-iq": {
+      "urlHash": "eaa7278f225dca098e287494",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:36+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:almahditv-us": {
+      "urlHash": "a45fe64f86765ec8f0da6b0c",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:36+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:almajdholyquran-sa": {
+      "urlHash": "50ca7e739cf6693fb23a9089",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:49:36+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:alzahratvturkic-tr": {
+      "urlHash": "c35c1543970888e35d8e557e",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:49:36+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:alcancetv-ve": {
+      "urlHash": "24a9b4de6f77284c4eaf0511",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:49:36+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:alcancetv-mx": {
+      "urlHash": "3e7ce5ad93106d7fd187b2f4",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:36+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:alerthalnabawichannel-jo": {
+      "urlHash": "482fb3bfc8ffb7562b402f8d",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:49:41+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:alfaomegatv-ro": {
+      "urlHash": "2309bdac493c0edf1242bbe7",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:49:41+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:alfathatfaltv-eg": {
+      "urlHash": "06c003c2ae8b07fdc7c798d1",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:49:41+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:alfathsonnahtv-eg": {
+      "urlHash": "48a5402a74f326d5684d1e65",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:49:41+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:alfathtv-eg": {
+      "urlHash": "dcbd240780947c438d5e3ed9",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:49:41+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:alientovision-us": {
+      "urlHash": "43176caf37116760c2e1d3fe",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:49:41+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:alimantv-lb": {
+      "urlHash": "9a043cbdbee3230b52741759",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:41+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:alistiqamatv-om": {
+      "urlHash": "5a80ffc4b48b824661790da5",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:41+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:alkarmatvaustralia-us": {
+      "urlHash": "7bc4d1c574ee9a5b2a77a9bb",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:42+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:alkarmatvfamily-us": {
+      "urlHash": "1f8eeaab0f9bd412ca7fc98c",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:42+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:alkarmatvmiddleeast-us": {
+      "urlHash": "ea2c8b498c0378249ce19fdb",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:42+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:alkarmatvnorthamericacanada-us": {
+      "urlHash": "e5fe5017c19fe7c07e9589b7",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:42+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:alkarmatvpraise-us": {
+      "urlHash": "f11963f19a083da6cf62aea6",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:42+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:alkarmatvtalmazadiscipleship-us": {
+      "urlHash": "110a69e0edc8b715104dca8a",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:42+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:alkarmatvyouthenglish-us": {
+      "urlHash": "98d5dc9e124776518db271ba",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:42+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:alkawthartv-ir": {
+      "urlHash": "f140d2c37714476bf3b8416c",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:49:42+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:alkerazatv-us": {
+      "urlHash": "ee7c9981476ba18f90acc3c2",
+      "status": "invalid_media",
+      "checkedAt": "2026-12-15T21:49:44+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:almagdtvmiddleeast-us": {
+      "urlHash": "1567c2472a67ec2c32463088",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:44+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:almagdtvnorthamerica-us": {
+      "urlHash": "bfcd839ef04fb01615afc397",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:44+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:alphadigital-ug": {
+      "urlHash": "2fa7569c752dc86e2d5afa3a",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:49:44+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:alphaetomegatv-ci": {
+      "urlHash": "0f077a0e3ce262714fff9538",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:49:44+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:alquran-iq": {
+      "urlHash": "2dde2e32b1e17c5644014791",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:44+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:alwafatarim-id": {
+      "urlHash": "0f8cf45668a66cd21855a6ac",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:44+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:amazingdiscoveriestv-ca": {
+      "urlHash": "47fe6b3b6572878b2595bee2",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:44+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:amigostvchiquimula-gt": {
+      "urlHash": "a5b24988db31a9595f0b5b21",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:44+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:angeltv-in-africa": {
+      "urlHash": "3aca535a8f420fe99734783b",
+      "status": "http_error",
+      "checkedAt": "2026-12-15T21:49:44+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:angeltv-in-america": {
+      "urlHash": "aacdb56fa9b1cddcb49c07c9",
+      "status": "http_error",
+      "checkedAt": "2026-12-15T21:49:45+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:angeltv-in-arabia": {
+      "urlHash": "e0608b65dead6468f1ba1422",
+      "status": "http_error",
+      "checkedAt": "2026-12-15T21:49:45+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:angeltv-in-australia": {
+      "urlHash": "8bd135e95ad927e6edfa2032",
+      "status": "http_error",
+      "checkedAt": "2026-12-15T21:49:45+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:angeltv-in-chinese": {
+      "urlHash": "dc51943baad1ee6192f4e448",
+      "status": "http_error",
+      "checkedAt": "2026-12-15T21:49:46+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:angeltv-in-fareast": {
+      "urlHash": "600d28cf9adc3ee654962971",
+      "status": "http_error",
+      "checkedAt": "2026-12-15T21:49:46+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:angeltv-in-hebrew": {
+      "urlHash": "434e1941a2e4f48825a79346",
+      "status": "http_error",
+      "checkedAt": "2026-12-15T21:49:46+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:angeltv-in-india": {
+      "urlHash": "a692b9b7fc6f01c20b395cc2",
+      "status": "http_error",
+      "checkedAt": "2026-12-15T21:49:52+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:angeltv-in-portuguese": {
+      "urlHash": "63bfa102c0ed20c42948ecfa",
+      "status": "http_error",
+      "checkedAt": "2026-12-15T21:49:52+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:angeltv-in-spanish": {
+      "urlHash": "d84afad457277bc5460220cc",
+      "status": "http_error",
+      "checkedAt": "2026-12-15T21:49:52+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:angelustv-ro": {
+      "urlHash": "3983782e29717b364a8c440d",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:49:52+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:apostoltv-hu": {
+      "urlHash": "73288a8caaab0dd0b2008f16",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:52+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:approvaltv-ng": {
+      "urlHash": "e027de83277a78951432b10a",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:52+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:aptimtv-ng": {
+      "urlHash": "bbc2fc19a38ecfb0351e5d33",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:49:52+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:arboldevidatv-sv": {
+      "urlHash": "6dc761ed5c90482c5fd74388",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:49:52+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:arktv-ug": {
+      "urlHash": "a86988a3d2e4e64ea847c105",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:52+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:asfiyahitv-sn-sd": {
+      "urlHash": "834fc2454215bbecb65f1324",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:49:52+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:ashrafichannel-in": {
+      "urlHash": "50af9b48b3747b059200e5e4",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:49:52+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:assadissa-ma-sd": {
+      "urlHash": "af93283c27fbbe70d9e24388",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:49:52+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:assirattv-ir": {
+      "urlHash": "4e0a5947fc00a12ea4d1ad2e",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:53+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:kbsvdt1-us": {
+      "urlHash": "553f36011c23db6a1f2c4c73",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:54+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:atvsat-us": {
+      "urlHash": "7b77aed754574b9ebac8fcf2",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:54+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:audaztv-ve": {
+      "urlHash": "9efb3b8b848ae04521d4f518",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:49:54+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:aviationtv-ke": {
+      "urlHash": "2f6575d656ebe7981ca24c1f",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:49:58+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:avivamientotv-do": {
+      "urlHash": "4c089457450c23e3cc343246",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:49:58+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:avivamientotv-co": {
+      "urlHash": "199a996344686569efa71879",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:58+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:bahrainquran-bh": {
+      "urlHash": "1697eb9739fd59d2f2f453cb",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:58+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:bayyinattv-iq": {
+      "urlHash": "83f66dab498c9a08c48401ed",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:49:58+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:bbstv-kr": {
+      "urlHash": "a51b5fcc392381edfb0cf404",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:58+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:beautifullifetv-tw": {
+      "urlHash": "63206b269a028bb5bb70fae6",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:58+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:beitolabbastvchannel-iq": {
+      "urlHash": "66c86aa0559345172cbedf72",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:58+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:benietv-ci": {
+      "urlHash": "87a0f870a666e9eafa321226",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:49:58+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:betgospel-us": {
+      "urlHash": "132d07059dbf0d6e78a17238",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:49:59+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:betheltv-pe-sd": {
+      "urlHash": "b1236bbdf6de9b05156e50b5",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:59+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:betterlifetv-us": {
+      "urlHash": "bc4828a22fac5a1a48bb2a0d",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:49:59+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:bichritv-sn-sd": {
+      "urlHash": "8fbcb6605e65fb33072269c3",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:49:59+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:aaseervathamtv-in": {
+      "urlHash": "355f78153ba61f6d32dfa118",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:49:59+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:k21jqd1-us": {
+      "urlHash": "fe92f5bc9f5c9347afb34242",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:49:59+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:ewtnbonumtv-hu": {
+      "urlHash": "b678c809a254832dff7cb9ee",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:49:59+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:boonniyomtv-th": {
+      "urlHash": "2b05030eae7a8042e55a56c6",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:50:04+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:btltv-ke": {
+      "urlHash": "c4a5b6844ef386a5a165b410",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:50:04+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:btntv-kr": {
+      "urlHash": "feff302b682cefead0c6272e",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:50:04+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:bxinspire-us": {
+      "urlHash": "f6b66d6f74c2281575b17bdc",
+      "status": "http_error",
+      "checkedAt": "2026-12-15T21:50:04+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:canal13jujuy-ar": {
+      "urlHash": "1bd9dc216fa6589bae0a7cdf",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:50:04+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:canal21-ni": {
+      "urlHash": "53431979ae89d8979f54e516",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:50:04+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:canal27-gt": {
+      "urlHash": "ecc9ebdd9b87dceb2063dde0",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:50:04+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:canal29tva-bo-sd": {
+      "urlHash": "7fef45a5fc1e0d1c7be48514",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:50:04+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:canal30tvbethel-gt": {
+      "urlHash": "5b12180192fd567f86963a4f",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:50:04+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:canal65-sv": {
+      "urlHash": "be2488cb6273520f8b1c046a",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:50:04+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:jesustv-gt": {
+      "urlHash": "57ea0bf3d5cceea2ec0214db",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:50:04+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:canaliglesialuzyverdad-gt": {
+      "urlHash": "76b2e93c6a9ff9d7ea14f962",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:50:04+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:canalisb-cl": {
+      "urlHash": "981cf01e1a9da123c9296224",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:50:05+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:canaloracionconson-co": {
+      "urlHash": "5b494570493d1bfd6cfee664",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:50:05+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:canalpeniel-gt": {
+      "urlHash": "58335c9bef46729af1ef28c4",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:50:05+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:canalsantamaria-ar": {
+      "urlHash": "c48e6941a8b4185a1d665b2d",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:50:05+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:canaltelefamilia-co": {
+      "urlHash": "7d7fe460eef06a6ccce87bbe",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:50:10+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:canaltvradiomayatgba-gt": {
+      "urlHash": "d9472d00eb32e0a170b5e99a",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:50:10+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:candelariatv-gt": {
+      "urlHash": "3e6db4e1a88a3b29a3809bf7",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:50:10+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:candelitatv-pr": {
+      "urlHash": "6133ae6cca93dc3c4754b5c6",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:50:10+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:caribbeangospeltv-jm": {
+      "urlHash": "565a66250fbeaa9128728bb1",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:50:10+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:caritastv-py": {
+      "urlHash": "93745ee67e824d75c345afd9",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:50:10+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:catholictv-us": {
+      "urlHash": "b5a409839f617e11f09f587c",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:50:10+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:caughtuptv-ng": {
+      "urlHash": "b419dd4728ceb3889c9e1aba",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:50:10+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:cbnespanol-us": {
+      "urlHash": "09faf5d1e8f67916314939c3",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:50:10+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:cbnfamily-us": {
+      "urlHash": "45feca99e57fde234171b99c",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:50:10+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:cbngospel-vg": {
+      "urlHash": "3cd9916211dff78aa1915b2f",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:50:10+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:cbnnews-us": {
+      "urlHash": "f971ebeec03eb2f6074781b3",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:50:10+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:cccoaspiretv-ug": {
+      "urlHash": "5fa80488c6297fb805536855",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:50:10+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:ccichannel-hn": {
+      "urlHash": "5a8a34387ebee74b6af40571",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:50:10+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:ccpvtelevision-cd": {
+      "urlHash": "1cd76b34b4f417ce31daee19",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:50:10+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:cctn47-ph": {
+      "urlHash": "8e9d8ebd8477307f19a2a149",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:50:11+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:cdminternacional-pr": {
+      "urlHash": "bbe8126a3403ae13a6628256",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:50:28+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:cetelmontv-es": {
+      "urlHash": "42c9a86a2d859a0472fe0a6c",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:50:28+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:catholicfaithnetwork-us": {
+      "urlHash": "2671f65190d20f05bdfcb984",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:50:28+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:cgntvchinese-tw": {
+      "urlHash": "96b833ca34b303b765a44966",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:50:28+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:cgntvjapan-jp": {
+      "urlHash": "62787921f2dea79abea0b0f8",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:50:28+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:cgntvsouthkorea-kr": {
+      "urlHash": "7f02d215e6745ac8b6c80bf3",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:50:28+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:ch4teen-kw-sd": {
+      "urlHash": "4498ad7882cc2da32e218e7f",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:50:28+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:chabibatv-sn": {
+      "urlHash": "1349b9381ae8fdd284969211",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:50:28+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:channeldivya-in": {
+      "urlHash": "9f999c944af9d34497a4bda3",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:50:29+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:channelwin-in": {
+      "urlHash": "416be2a5c2d1c2890049def7",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:50:29+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:charitytv-lb": {
+      "urlHash": "6721671258e30cdef23f3c88",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:50:29+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:cholutecatv-hn": {
+      "urlHash": "9d81494c6b0ff891f7346f96",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:50:29+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:chosentvenglish-ng": {
+      "urlHash": "eecd10e82a8b765fed9ae7cf",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:50:29+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:christianyouthchannelcyc-us": {
+      "urlHash": "52d83402b356fbd7c9eaead7",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:50:29+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:cielotv-do": {
+      "urlHash": "cace3b671ea8f9926dbbe080",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:50:30+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:citramuslim-id": {
+      "urlHash": "9cafb5fc25f0acc843a933b2",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:50:30+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:clergytv-ke": {
+      "urlHash": "18fa886921fb8aa1f156fa46",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:50:34+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:cloveworldtv-ng": {
+      "urlHash": "c55e4a4a0aca0efebbc7c9fd",
+      "status": "http_error",
+      "checkedAt": "2026-12-15T21:50:34+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:cna-dz": {
+      "urlHash": "1db27f5c22b2749d402a1fb8",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:50:34+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:cni-gt": {
+      "urlHash": "97287c6b728f4d5566bd4005",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:50:34+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:compassiontv-cd": {
+      "urlHash": "8d4cf2f0149fccae9f520fb3",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:50:34+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:coptictv-eg": {
+      "urlHash": "3d077b43a3a8e88c3149c47b",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:50:34+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:churchofugandafamilytelevision-ug": {
+      "urlHash": "46b5afd60206f98a34096a52",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:50:34+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:cozatv-ng": {
+      "urlHash": "a3612c8b36253d7b0716d18a",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:50:34+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:creationtv-hk": {
+      "urlHash": "ad5ec7b4916e2feeabe269b9",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:50:34+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:credotv-ro": {
+      "urlHash": "7645e6bed8a1372ace773656",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:50:34+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:cristianatv-es": {
+      "urlHash": "0974c39d13ef27217f0ef395",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:50:34+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:cristotv-gt": {
+      "urlHash": "599ab7d773065036c7f9cfad",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:50:34+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:cristovision-co": {
+      "urlHash": "410d8d4ce1dbebdbc4f39c8a",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:50:35+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:csattv-us": {
+      "urlHash": "69febfec85689e8bb7ba955f",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:50:35+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:ctn-us": {
+      "urlHash": "5cc83225cfeac245f633bde4",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:50:35+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:weludt1-pr": {
+      "urlHash": "307c54fa78a7456af9b2bd01",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:50:35+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:ctstv-kr": {
+      "urlHash": "5085d4318bbaba054683c43c",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:50:36+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:daaitv-id": {
+      "urlHash": "554bc6b3c48b70e23fd6fcf3",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:50:36+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:daawahtv-tr": {
+      "urlHash": "a253ead2e257c9a5d9884408",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:50:36+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:dacwatv-ke": {
+      "urlHash": "e01cd7b148207aaf41e71300",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:50:36+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:daystartv-us-sd": {
+      "urlHash": "7e5073dac0515f696b12963a",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:50:36+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:destinyvoicestv-ke": {
+      "urlHash": "a3e8f0ef3d0e72b6ca271f93",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:50:36+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:dhammatv-id": {
+      "urlHash": "79004f33e203e5138312125e",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:50:36+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:dhammasaphatv-vn": {
+      "urlHash": "6226414b47f1f7ca9f14ce54",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:50:36+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:dheerantv-in": {
+      "urlHash": "cd204338ca966287fef09ee6",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:50:36+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:dieneuezeittv-ch": {
+      "urlHash": "0fbaf756b94fe9474c17122e",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:50:36+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:diosteve-hn": {
+      "urlHash": "c4dc2809ddb0c735f9e6b042",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:50:36+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:diostevekids-hn": {
+      "urlHash": "78d8b97646f5662c4d213f9b",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:50:36+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:divinamourtv-ci": {
+      "urlHash": "638f84fef5d9552d755bedf4",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:50:37+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:divyadarshantv-np": {
+      "urlHash": "3942250d79daf96aa62f3d16",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:50:37+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:diyanettv-tr": {
+      "urlHash": "73fb4ebd0d8a7d9a2dfa3e05",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:50:37+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:diyartv-tr": {
+      "urlHash": "b6b50c580f7cf90af9e6ce0a",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:50:37+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:dnjtv-pr": {
+      "urlHash": "c5124842bae460534d25a322",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:50:46+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:dosttv-tr": {
+      "urlHash": "19d7f772eb38844c54a5c59e",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:50:46+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:dovetv-ng": {
+      "urlHash": "853e11e94db08c5b7e0cd671",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:50:46+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:drgenescott-us": {
+      "urlHash": "4edd00765f81dae79024e15b",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:50:46+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:dreamtv-ug": {
+      "urlHash": "20d4c5fbd78d65053b678f22",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:50:46+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:dunamistv-ng": {
+      "urlHash": "a48d4961324521897a66c71b",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:50:46+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:dynamicgospeltv-tg": {
+      "urlHash": "91a4f55cc73bd176fb72e33f",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:50:46+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:ebenezertv-hn": {
+      "urlHash": "46cf52698499845bf1217808",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:50:46+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:ebntelevision-pr": {
+      "urlHash": "35203410173f38ea03875eac",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:50:46+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:ebntv-ke": {
+      "urlHash": "3148675fbef273dbaee1a611",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:50:46+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:echtjetzttv-de": {
+      "urlHash": "61aca5e81b87924fd35ff8c5",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:50:46+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:efesotelevision-mx": {
+      "urlHash": "c2a16b3b3d8c1ed21ebfe604",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:50:46+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:elcaminotv-sv": {
+      "urlHash": "9bdfc8bda5319d1358a94077",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:50:46+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:elolamtv-gt": {
+      "urlHash": "26b0adcfe01cffb2496befe2",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:50:46+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:elpuertotv-do": {
+      "urlHash": "9a1d3c25c582d8d4c5eabb78",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:50:46+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:elroitv-gt": {
+      "urlHash": "f32b3a0f6e20c48020b2695e",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:50:46+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:elbesharagtv-us": {
+      "urlHash": "45ccfbc11467933aa8c7be08",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:50:50+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:elevatetv-ke": {
+      "urlHash": "b5d0f6e7bf8741254560fb20",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:50:50+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:elijahtv-gh-sd": {
+      "urlHash": "8836f7140abe1e049ea54f03",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:50:50+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:elimtv-sv": {
+      "urlHash": "c01980b5577ab51453651334",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:50:50+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:elshaddaitelevisionnetwork-uk": {
+      "urlHash": "bf8dfcd78fda32f41892e0ee",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:50:50+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:emanchannel-uk": {
+      "urlHash": "29f96a7089ee072f2ba44824",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:50:50+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:emmanueltv-ng-sd": {
+      "urlHash": "53d635a43033e3f01b0da263",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:50:50+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:entv-hn": {
+      "urlHash": "80a7065d77f203a8fbd0d07a",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:50:50+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:enlace-cr": {
+      "urlHash": "eac67a9955cf16acda7976d7",
+      "status": "timeout",
+      "checkedAt": "2026-12-15T21:50:50+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:eretv-fr": {
+      "urlHash": "888760052ac0250db23201e5",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:50:50+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:erfanhalghehtv-ca": {
+      "urlHash": "80ea707e7cf5dd2ccac0c68b",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:50:50+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:ertsulovneba-ge-sd": {
+      "urlHash": "9967d55cf4f9a4eb5ebbc260",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:50:50+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:esaie45tele-cg-sd": {
+      "urlHash": "17a6094ff2c2a0522e0d5ee3",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:50:50+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:eslahtv-af": {
+      "urlHash": "02b60d52aa13f7f4b29454c7",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:50:50+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:esnetv-us": {
+      "urlHash": "2bdad48b577d4c3df9e2889a",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:50:50+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:espiritusantoyfuegotv-gt": {
+      "urlHash": "2ab8b5d7c8fd55ec6f22bd61",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:50:50+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:eternallifetvnetwork-us": {
+      "urlHash": "c7d961218ee4330ccf34101a",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:51:00+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:ewtn-us-africaasia": {
+      "urlHash": "c2f57c7c72a77271ea8466a2",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:51:00+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:ewtn-us-asiapacific": {
+      "urlHash": "0b9d4d9f6fea9ca9913e56c9",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:51:00+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:ewtn-us-canada": {
+      "urlHash": "2b78ec64e865ba07a92b31d7",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:51:00+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:ewtn-us-spanishlatinamerica": {
+      "urlHash": "4bcc0317326c7380fdf110c5",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:51:00+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:ewtn-us-unitedstates": {
+      "urlHash": "9d443b5e0078038158066cbd",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:51:00+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:ewtn-us-europe": {
+      "urlHash": "d980e97aaa5a32adaea37240",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:51:00+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:ewtn-de": {
+      "urlHash": "f53aab3f58e23f5f9a1a4b10",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:51:00+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:ewtnpoland-pl": {
+      "urlHash": "524fb1603a1f8412a5781025",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:51:00+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:ewtnukraine-ua": {
+      "urlHash": "9ef73d93452f2fff48d5170a",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:51:00+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:exodustv-si": {
+      "urlHash": "3acef85bec321bfd6e3e29ee",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:51:00+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:exploitstv-ci-sd": {
+      "urlHash": "9f947552eff4a1885da345ba",
+      "status": "timeout",
+      "checkedAt": "2026-12-15T21:51:00+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:expresiontv-gt": {
+      "urlHash": "eac0e10f02478c78b72d6943",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:51:00+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:extrematv-cr": {
+      "urlHash": "014697f8e77ca0ee4214bebc",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:51:01+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:faithtv-za": {
+      "urlHash": "fcf026353c341d65d4ad5919",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:51:01+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:fajartv-id": {
+      "urlHash": "891a1b73494800a2d9844ba6",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:51:01+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:farmodatv-iq": {
+      "urlHash": "5b5f4aabbe7d3acc14cef305",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:51:08+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:farodesantidadtv-pr": {
+      "urlHash": "7d1cf9fa1a637bbd91f7e16a",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:51:08+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:fazaltv-pk": {
+      "urlHash": "b55651e699afc245f51aa7d7",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:51:08+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:feviviente-gt": {
+      "urlHash": "f7d7b736a81a6fc636bfbd44",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:51:08+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:fgtv-kr": {
+      "urlHash": "68be2cad154205b361a87793",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:51:08+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:ficoatv-ec": {
+      "urlHash": "6973bb9946cdaa611beca90e",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:51:08+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:firetv-gh-sd": {
+      "urlHash": "a35bac0455c59cb79fb2c339",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:51:08+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:firstlight-nz": {
+      "urlHash": "66c30c2529f282ad40c8439a",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:51:08+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:flametv-ng": {
+      "urlHash": "cb314090ce6a25c586a2ae04",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:51:08+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:fontetv-br": {
+      "urlHash": "1a46af9bcb88cd90b3bb3b18",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:51:08+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:foursquaretv-ng": {
+      "urlHash": "04db2c8bf67ef7a0607828a2",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:51:08+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:franchstv-gt": {
+      "urlHash": "db94ce4481db4ee9843010f6",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:51:08+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:frecuenciaftv-co": {
+      "urlHash": "3d47d79a045f5acda1be1cd3",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:51:08+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:freedomexperiencetv-ug": {
+      "urlHash": "0f12223297f0a038463b14d7",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:51:08+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:ftvtelevisionfamiliar-sv": {
+      "urlHash": "8de424a2cb4a4defe27bf299",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:51:08+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:gawahitv-pk": {
+      "urlHash": "8ab3cb3476482fa6dbf3c2e0",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:51:09+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:globalbuddhistnetwork-us": {
+      "urlHash": "283d804b3294657982e3a2f9",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:51:26+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:gcn-kr": {
+      "urlHash": "5b8f0ebac44c00d7c1799c62",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:51:26+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:gdnsludhiana-in": {
+      "urlHash": "3c4f8e39c51e8bbcf90dddc1",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:51:26+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:genesistelevision-us": {
+      "urlHash": "a3a50c4890b22281445c6de5",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:51:26+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:giovannipaolotv-it": {
+      "urlHash": "b5757ae763c04e5d293b4783",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:51:26+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:gcnamerica-us": {
+      "urlHash": "93102296219ca9feae9ea500",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:51:26+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:gmtv-ng": {
+      "urlHash": "a7894aaa6388a35308088592",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:51:26+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:gnftv-za": {
+      "urlHash": "aeb3e0e5317c9f81aad4ffdf",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:51:26+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:godtvafrica-za": {
+      "urlHash": "bfe6db1d670c1b1abb03f789",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:51:26+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:kpcbdt1-us": {
+      "urlHash": "2f5411a53116737363ca60ae",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:51:26+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:goodshepherdtv-in": {
+      "urlHash": "b6c8306a8f6e5fdb0fe6e8cb",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:51:26+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:goodtv-tw": {
+      "urlHash": "2e0f69566f53d5e9e2c47347",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:51:26+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:good2-tw": {
+      "urlHash": "f274d43a6e292933e7722553",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:51:27+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:goodlife45-us": {
+      "urlHash": "3b4a0cb1acf05e1683c9eb0e",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:51:27+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:goodnewstv-in": {
+      "urlHash": "e44769ed9fe5b2b8c201668f",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:51:27+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:goodtv-kr": {
+      "urlHash": "f5f66b0e62a7cd52ed2a081b",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:51:28+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:gbntv-us": {
+      "urlHash": "c555bc1e8436f58d3dfd4827",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:51:34+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:gospelcartoon-br": {
+      "urlHash": "12817064bb9bd5b35661bad8",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:51:34+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:gospelmovietv-br": {
+      "urlHash": "105f0789d8aff291aa393ca3",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:51:34+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:gospeltruthtv-us": {
+      "urlHash": "de64387753677cf2db21ae36",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:51:34+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:gospeltvindia-in": {
+      "urlHash": "76ebbf042ab5fe01dbc36f26",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:51:34+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:gracefamilytv-in": {
+      "urlHash": "52e55bc592d363e2718a1a85",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:51:34+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:gracenetwork-pk": {
+      "urlHash": "3bdf0622c58101de65b36a98",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:51:34+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:grantv-hu": {
+      "urlHash": "30a400052283ecaee7d10863",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:51:34+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:gsgtv-sv": {
+      "urlHash": "bd19fc215c3078ac4f8f576e",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:51:34+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:guguddetv-ug": {
+      "urlHash": "d6fcdd9cf2a7034bb441e028",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:51:34+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:gursikhsabhatv-ca": {
+      "urlHash": "9b6764c3bac2b2ebca352a09",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:51:34+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:habibtv-ir": {
+      "urlHash": "4e974c361b253aa3570a6df9",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:51:35+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:haditv3-iq": {
+      "urlHash": "a44dd8588ce80b0b66a5b39f",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:51:35+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:haditv1-iq": {
+      "urlHash": "1d6d0546ee10fcc6a5764e3d",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:51:35+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:haditv4-iq": {
+      "urlHash": "17f037a1d6ab4dd58ee001d4",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:51:35+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:haditv5-iq": {
+      "urlHash": "45dd85665c0ee17da042e6db",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:51:35+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:haditv6-iq": {
+      "urlHash": "ffa3614e0a11d1bfb70f44cb",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:51:52+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:harvesttv-in": {
+      "urlHash": "bc99da46cf1038f14638e704",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:51:52+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:harvesttvkeralam-in": {
+      "urlHash": "d49c0bc07a01b834400c63f0",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:51:52+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:healingjesustv-gh": {
+      "urlHash": "2f8eb808397d6461253ef116",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:51:52+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:heavenboundtv-ke": {
+      "urlHash": "a8ef6fb80f01a5677bddac3b",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:51:52+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:hidabroot-il": {
+      "urlHash": "25079ffc587e002b617553c5",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:51:52+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:hilaaltv-za": {
+      "urlHash": "fcb154a6afd32a8d0382c1b9",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:51:52+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:himlentv7-fi": {
+      "urlHash": "298c3f217055e5aad0720328",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:51:52+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:hisgracetv-ke": {
+      "urlHash": "01ef158b4f2597f27b96ba39",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:51:52+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:hktv-pk": {
+      "urlHash": "4fc63dadc580c4a057eb8c3e",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:51:52+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:holyquranradionablus-ps": {
+      "urlHash": "11790c1e8df923f676cb857a",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:51:53+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:holygodtv-fr": {
+      "urlHash": "9ee35fa56a06ad92bcbe6388",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:51:53+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:homebasetv-za": {
+      "urlHash": "d0a34e8fce8a1cf716cfe10f",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:51:53+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:hope4lifetv-us": {
+      "urlHash": "ee45158ae34de6ad96a3da65",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:51:53+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:hopechannelafrica-us": {
+      "urlHash": "848049bf051bfa1ca4d5c785",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:51:53+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:hopechannelaustralia-au": {
+      "urlHash": "8d268484b8968a8c18666cb0",
+      "status": "invalid_media",
+      "checkedAt": "2026-12-15T21:51:53+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:hopechannelbulgaria-bg": {
+      "urlHash": "83a9b6ea6d69d3d96d794023",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:52:02+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:hopechannelgerman-de": {
+      "urlHash": "12ad8e615cfade3b53836342",
+      "status": "invalid_media",
+      "checkedAt": "2026-12-15T21:52:02+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:hopechannelghana-gh": {
+      "urlHash": "1ebf98b8baadf0a9215fd7b7",
+      "status": "invalid_media",
+      "checkedAt": "2026-12-15T21:52:02+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:hopechannelindia-in": {
+      "urlHash": "268c60997a3ea475d679ecd1",
+      "status": "invalid_media",
+      "checkedAt": "2026-12-15T21:52:02+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:hopechannelinteramerica-us": {
+      "urlHash": "4c5d7c2f8ff2f9946027ed45",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:52:02+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:hopechannelinternational-us": {
+      "urlHash": "a581152434bebf58ea060a82",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:52:02+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:hopechannelnorway-no": {
+      "urlHash": "9e8a97e7d14a6de904b6de77",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:52:02+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:hopechannelnorthamerica-us": {
+      "urlHash": "c4ffe33a4adad97dfa71293d",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:52:02+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:horemowtv-ng": {
+      "urlHash": "f60985c1a2ba60933decba8b",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:52:03+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:hosannavision-pa": {
+      "urlHash": "cd5b53738f7b6c8bb378fff1",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:52:03+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:hudatv-eg": {
+      "urlHash": "8a01738dc516853a6b6549f4",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:52:03+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:iamchannel-id": {
+      "urlHash": "4f2766cf414afa79eb4d3ff4",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:52:03+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:ibntv-tz": {
+      "urlHash": "b0512defc8196e7924a16d5f",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:52:03+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:ibntvafrica-tz": {
+      "urlHash": "c90132c3800810f6b885439c",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:52:03+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:ictv-ke": {
+      "urlHash": "57589136ee60292e334aa146",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:52:03+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:ieanjesusecuador-ec": {
+      "urlHash": "6c9167b0140227f1b85e055f",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:52:03+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:iestv-pt": {
+      "urlHash": "69695cbf21a407e247140bd6",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:52:09+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:iglesiadelcamino-gt": {
+      "urlHash": "1d0d6c4115563a89d584c318",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:52:09+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:iipctv-ca": {
+      "urlHash": "3dcf83e8c8ce24b486faa69d",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:52:09+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:imamasrtv-iq": {
+      "urlHash": "0f23eb257cfb4789e97a5440",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:52:09+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:imamhusseintv1-iq": {
+      "urlHash": "fca0e1f7ec514f06af5d28eb",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:52:09+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:imamhusseintv2-iq": {
+      "urlHash": "3881ba08731345a756ff8143",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:52:09+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:imamhusseintv3-iq": {
+      "urlHash": "c8d66b8b0591b71dbeed325d",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:52:09+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:imamhusseintv4-iq": {
+      "urlHash": "6219a1205baf2214c0cfc6eb",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:52:09+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:imantv-us-sd": {
+      "urlHash": "5a0cda59c22b54e7ecf89f3a",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:52:09+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:immaculatatv-ch": {
+      "urlHash": "b85356083dd8c5daaa8c7d91",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:52:09+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:impacttvnetwork-us-sd": {
+      "urlHash": "9d138f05d95da0d466bfa4c6",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:52:09+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:impdtv-br": {
+      "urlHash": "b1de0b7203666232f0f4eb16",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:52:09+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:inctv-ph": {
+      "urlHash": "9a55b8b0b957f4e1777625a0",
+      "status": "http_error",
+      "checkedAt": "2026-12-15T21:52:09+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:inmaculadatv-hn": {
+      "urlHash": "fea1af47d6e416e70c864744",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:52:09+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:iplustv-in": {
+      "urlHash": "942e33a9917ccd8a1519fca0",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:52:09+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:iqratv-uk-sd": {
+      "urlHash": "80358f6eaafeb41b72b6a14c",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:52:10+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:iqraaarabic-sa": {
+      "urlHash": "0398cf0468f282f9edfa520b",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:52:16+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:iqraaquran-sa": {
+      "urlHash": "66544c8190340549f1882bc1",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:52:16+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:iranjewishtv-ir": {
+      "urlHash": "35cb4a9c11b3dbb307a3481b",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:52:16+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:irrtv-fi": {
+      "urlHash": "ac6e77608bc159a3ba0ec4a2",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:52:16+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:isaactv-pk": {
+      "urlHash": "28d409651af5410ccfaab1cb",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:52:16+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:ishwarbhaktitv-in": {
+      "urlHash": "5bc284fa1fb0c53d1320f0bf",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:52:16+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:islamchannel-uk": {
+      "urlHash": "a51dfa6097ce87e8c791d3b6",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:52:16+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:islamchannelurdu-uk": {
+      "urlHash": "127b16be20bd305734546d1e",
+      "status": "timeout",
+      "checkedAt": "2026-12-15T21:52:16+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:imtv-sn": {
+      "urlHash": "f25926362956b4317cebf61c",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:52:16+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:itssupernaturalnetwork-us": {
+      "urlHash": "b2be526f303af6546aa7e202",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:52:16+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:izzahtv-id": {
+      "urlHash": "dcaa3dd7c391063e779efa3f",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:52:16+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:jazmintv-do": {
+      "urlHash": "99622091c571eafb1d1a6195",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:52:16+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:jbntv-hn": {
+      "urlHash": "11cca56f11496985923f89db",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:52:16+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:jbn-ni": {
+      "urlHash": "66b1ac3caa9284c5766b3cfe",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:52:16+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:jbs-us": {
+      "urlHash": "6b2dce750a2e3839836c5a99",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:52:16+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:jcmtv-ke": {
+      "urlHash": "e54d48f5b2f9bde3139d4b06",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:52:17+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:jehovanissi-gt": {
+      "urlHash": "e0558d481c38daaae2cc16e8",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:52:22+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:jehovatv-hn": {
+      "urlHash": "eb16fc487fe7ec49e6261ceb",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:52:22+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:jewishlifetelevision-us": {
+      "urlHash": "39ff08c91e694054de860b67",
+      "status": "http_error",
+      "checkedAt": "2026-12-15T21:52:22+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:jn19-pe": {
+      "urlHash": "729d9c22c5c7890fad6bda9f",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:52:22+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:joshuatv-pk": {
+      "urlHash": "97a559ef395e576e88098edc",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:52:22+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:josuetv-sv": {
+      "urlHash": "f3a566e608684f031913edc9",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:52:22+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:jubilotv-gt": {
+      "urlHash": "995cb10a694dd4297d144f86",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:52:22+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:juventudrenovadaenelespiritusanto-us": {
+      "urlHash": "957a9323bc4d2f382918214d",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:52:22+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:ktv-at": {
+      "urlHash": "f966a0102a2302851ac78bd8",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:52:22+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:kabbalahforthepeopleisrael-il": {
+      "urlHash": "85eeea034833cf64d81f6794",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:52:22+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:kalemehtv-uk-sd": {
+      "urlHash": "d9d0064ad335a582320bac8d",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:52:22+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:kanal10asia-se": {
+      "urlHash": "c4f3cdb74f43765cec64182d",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:52:22+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:kanshitv-uk": {
+      "urlHash": "71af15c656f3d276c352fccb",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:52:22+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:kerussotv-hn": {
+      "urlHash": "26508c85b5e870375b522a32",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:52:23+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:kicctv-uk": {
+      "urlHash": "37d0e45da2cc91f2b1044bc2",
+      "status": "timeout",
+      "checkedAt": "2026-12-15T21:52:23+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:kingtv-pk": {
+      "urlHash": "75f533fb6897075e7a9665c1",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:52:23+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:kittv-at": {
+      "urlHash": "888844b23d64e5e68a8b2d49",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:52:29+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:kktv-ao": {
+      "urlHash": "158fe9b5bdb0726b9b60fd93",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:52:29+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:kkrtv-dk": {
+      "urlHash": "b681366c30a5d12ac55c60dc",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:52:29+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:koogitv-eg": {
+      "urlHash": "40a90dede801efbc96eb7ed6",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:52:29+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:kqsldt1-us": {
+      "urlHash": "b77a6f140bc8808aae44da09",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:52:29+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:kscedt2-us": {
+      "urlHash": "067f2084490a029728f36ccf",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:52:29+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:kstvuganda-ug": {
+      "urlHash": "84495635d36393e1b56e2f6e",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:52:29+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:kto-fr": {
+      "urlHash": "39455ad79ceedcb90561d26c",
+      "status": "http_error",
+      "checkedAt": "2026-12-15T21:52:29+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:ktvalqurain-kw": {
+      "urlHash": "730117c2873c911449205336",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:52:29+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:ktvethraa-kw": {
+      "urlHash": "38c3d05d2995811368a88baf",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:52:29+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:kuriakoskids-pt": {
+      "urlHash": "850a4e03d4e7c7304b92d9c0",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:52:29+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:kuriakostv-pt": {
+      "urlHash": "5ea68fd86b89c37246e1a6de",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:52:30+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:lavozdemaria-do-sd": {
+      "urlHash": "fc4cf2b9ab76b4638abc938d",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:52:31+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:lalegultv-tr": {
+      "urlHash": "a37328dfa640d02301611af5",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:52:31+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:lampfalltv-sn-sd": {
+      "urlHash": "98a2a6f5b8ae0aac7bef6f06",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:52:31+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:lbfdrtv-cd": {
+      "urlHash": "2c9348ef53296575b1a7c321",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:52:31+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:liberationtv-ng": {
+      "urlHash": "9c0b50d21c6895ef22435700",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:52:35+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:lifetv-ee": {
+      "urlHash": "8ff1f85fc8cadf4cb00d3a02",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:52:35+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:lifetv-in": {
+      "urlHash": "aa58da8461349b3390f6d031",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:52:35+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:kscedt1-us": {
+      "urlHash": "c7b652898f2e39997293a6c5",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:52:35+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:kscedt3-us": {
+      "urlHash": "4501e8f034d6766ee8f32d7c",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:52:35+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:lifestyletv-se": {
+      "urlHash": "265899b20f80a935d004eac5",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:52:35+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:lifetv-sk": {
+      "urlHash": "e6624a0d96993d33403675b9",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:52:35+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:lifevisiontv-us": {
+      "urlHash": "114142cbae623a891a1f892d",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:52:35+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:lightchannel-bg": {
+      "urlHash": "2ffeeff050dab019eaa7d429",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:52:35+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:lightchannel-de": {
+      "urlHash": "200de89d58efea97a407bc35",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:52:36+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:llbnhislight-us": {
+      "urlHash": "91e293a2c5b6309ebb142331",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:52:36+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:llbnhisword-us": {
+      "urlHash": "0f19531e43c2850d6a280f0a",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:52:36+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:llbntvarabic-us": {
+      "urlHash": "50327c491b8e408ce1aa6394",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:52:36+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:llbntvchinese-us": {
+      "urlHash": "eeb84777e694758569607ca1",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:52:36+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:llbntvkorean-us": {
+      "urlHash": "25446d14564d2e966b4b0404",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:52:37+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:llbntvlatino-us": {
+      "urlHash": "b464a9f64f6a57c57e715192",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:52:37+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:llbntvsouthasia-us": {
+      "urlHash": "55ab467604873d00aa92fb98",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:52:41+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:lingkartv-id": {
+      "urlHash": "64fd4f7466c14c4592d30421",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:52:41+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:kdocdt7-us": {
+      "urlHash": "a8e7621eedd0d0ee469b307b",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:52:41+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:livingfaithtv-us": {
+      "urlHash": "34772244224f03c294c913c6",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:52:41+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:lmtvfrench-ci": {
+      "urlHash": "0900d61a25e1e49c3969b0cd",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:52:41+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:logostv-es": {
+      "urlHash": "80a0999eb9c1d5cba9c9b948",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:52:41+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:logostv-us": {
+      "urlHash": "f8cd382a81ee73e9b87a3320",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:52:41+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:logostvenglish-us": {
+      "urlHash": "edb6e810689243de4265ed2e",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:52:41+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:logostvestudio-es": {
+      "urlHash": "1be12dbbe0ed53620403cec5",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:52:41+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:logostvkids-es": {
+      "urlHash": "2706f82814f7e70c3e8c6c02",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:52:41+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:loveworldarabic-ng": {
+      "urlHash": "bd3481774b04a4e24018c3c2",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:52:42+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:loveworldasia-ng": {
+      "urlHash": "2cf75e50848910e901dde9eb",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:52:42+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:loveworldcasa-ng": {
+      "urlHash": "9dbe8bcfdc9d09b4841f1dc8",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:52:42+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:loveworldeuro-ng": {
+      "urlHash": "b0c5a7cdbe181e3d47141711",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:52:42+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:loveworlditalia-ng": {
+      "urlHash": "1c22406adfdd96f0d3cfba59",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:52:42+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:loveworldpersia-ng": {
+      "urlHash": "53acd125b87b871d73707365",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:52:42+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:loveworldxp-ng": {
+      "urlHash": "6c21e1c648bbb8bb5b0f4f75",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:52:44+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:loveworldsat-ng-sd": {
+      "urlHash": "4c7442ff5fba4f420f60e093",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:52:44+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:luznacientetv-cr": {
+      "urlHash": "9731ea245eae5e7243b53c4c",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:52:44+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:lychnostv-gr": {
+      "urlHash": "f82fdd117968ea7aa55236e7",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:52:44+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:mabeshtv-gh-sd": {
+      "urlHash": "df728df46f8eebb1f35d679d",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:52:44+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:madanichannelbangla-bd": {
+      "urlHash": "d84d903ce1f230529bb0e6fb",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:52:44+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:madanichannelenglish-pk": {
+      "urlHash": "42c5da4c29d968b9abe5c017",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:52:44+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:madanichannelurdu-pk": {
+      "urlHash": "6ea97c23906c4b9ea0e33476",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:52:44+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:madhatv-in": {
+      "urlHash": "e97aef9711e824b28c9af903",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:52:44+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:majestadtv-us": {
+      "urlHash": "efd32f1af83c54041e90423e",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:52:44+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:makkahtv-sa": {
+      "urlHash": "c87667739606352f1078d038",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:52:45+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:manachurchonline-pt": {
+      "urlHash": "9d54d991a98ba3d00e7e0405",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:52:45+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:manacirkevonline-pt": {
+      "urlHash": "601b39b237bda9c53d428e4e",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:52:46+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:manaegliseonline-pt": {
+      "urlHash": "5bdb6e51d1123578d5db85e5",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:52:46+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:manaiglesiaonline-pt": {
+      "urlHash": "462a4dc4ae305d4996047c99",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:52:46+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:manaigrejaonline-pt": {
+      "urlHash": "bbed0c84416ab6dd7ef908b0",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:52:46+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:manatserkovonlayn-pt": {
+      "urlHash": "d63ab9ff6660d1e697faa09a",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:52:53+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:maranathatv-gh-sd": {
+      "urlHash": "cd74b12444cc5cff9271913c",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:52:53+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:mariavisionitalia-it": {
+      "urlHash": "37fe38d0cf64b780f423525e",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:52:53+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:mariavision-mx": {
+      "urlHash": "3089147f6c07ad483a9c3a42",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:52:53+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:mariaplusvisionmedjugorje-ba": {
+      "urlHash": "fba90e413b3108a1c0b4e8bc",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:52:53+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:marjaeyattvarabic-iq": {
+      "urlHash": "f75ee9ff04cc92ed0170d523",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:52:53+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:marjaeyattvenglish-iq": {
+      "urlHash": "d7d661259392c213c8b97e4c",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:52:53+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:marjaeyattvpersian-iq": {
+      "urlHash": "f06ede4d9d3f00653f281d75",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:52:53+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:mastervideo-pr": {
+      "urlHash": "2bc72dff7e9d05f2f263f797",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:52:53+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:masterstv-ng": {
+      "urlHash": "a88101e95b4f846577c58aa6",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:52:53+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:mcntelevision-gt": {
+      "urlHash": "79ede97b2d4d12a935073db2",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:52:53+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:medjugorjeitaliatv-it": {
+      "urlHash": "585fa27c63302b10bfd04612",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:52:53+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:mercytv-in": {
+      "urlHash": "2ab1b10ede9c2f5774da53d6",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:52:53+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:metanoiatv-cd": {
+      "urlHash": "f3d5fd9144f5182e6baae5e0",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:52:53+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:mgitv-id": {
+      "urlHash": "d55c7f7b5259de21c5eb0415",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:52:54+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:mhoneshraddha-in": {
+      "urlHash": "e86f39d2d9cec54203e7437f",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:52:54+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:minfavtv-pa": {
+      "urlHash": "7bcbd1ce6cf430fc0e72e531",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:53:00+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:miracletv-se": {
+      "urlHash": "d32b2abe6c6c04c5f9c20ef8",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:53:00+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:miracletvplus-ci": {
+      "urlHash": "02375e1f6911d9c893ab5b1e",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:53:00+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:misatv-ro": {
+      "urlHash": "465b0109f4b926be64d0201d",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:53:00+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:misectv-cm": {
+      "urlHash": "d636185a0fb2687692bba59b",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:53:00+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:mishapivoicetv-cd": {
+      "urlHash": "e2fc84c76c68625a6dd68a96",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:53:00+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:misioneltv-do": {
+      "urlHash": "5803b80bc5bab93df6952d97",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:53:00+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:missiontv-us": {
+      "urlHash": "24559ed1a228e7a2f6b9aa87",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:53:00+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:mmctvusa-us": {
+      "urlHash": "ef3b5d77a7fb215368a30714",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:53:00+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:mogpatv-gh": {
+      "urlHash": "cfb30acb5b0d7976b00d5e1f",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:53:00+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:mogpatvplus-gh-sd": {
+      "urlHash": "bd111eac133917a6bdf193e7",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:53:00+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:mohabattv-ir": {
+      "urlHash": "fbb85df011cae1affc914a8f",
+      "status": "invalid_media",
+      "checkedAt": "2026-12-15T21:53:00+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:mohabattv-us": {
+      "urlHash": "65ec09198a6f8568019955f8",
+      "status": "invalid_media",
+      "checkedAt": "2026-12-15T21:53:00+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:montemaria-mx": {
+      "urlHash": "527d3bd70368bf175cb18326",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:53:00+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:moregracetv-ng": {
+      "urlHash": "6cf44d21566f37710d377811",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:53:00+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:morningcloudtv-ke": {
+      "urlHash": "a0f30e14eecc7072d0f1f864",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:53:00+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:mouridetv-sn": {
+      "urlHash": "11af82e7922faed84cb041a5",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:53:06+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:mqtv-id": {
+      "urlHash": "c9bf93743e5ed1c3bb2c12db",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:53:06+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:mta1world-uk": {
+      "urlHash": "f2f5e888bd588c4cd1b9c02c",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:53:06+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:mta2europe-uk": {
+      "urlHash": "7b6b6ac84011f2287a9be396",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:53:06+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:mta3alarabia-uk": {
+      "urlHash": "0535994b4ff1d005bc5b60c9",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:53:06+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:mta4africa-uk": {
+      "urlHash": "18e791ea98db6e1a93311ea1",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:53:06+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:mta5africa-uk": {
+      "urlHash": "e826a463da3da4bc65a6dbb0",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:53:06+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:mta6asia-uk": {
+      "urlHash": "8174163c0ecc3a65c078f746",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:53:06+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:mta7asia-uk": {
+      "urlHash": "df38b666f283418e5a2a50e0",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:53:06+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:mta8america-uk": {
+      "urlHash": "44ac05050c5a084444d44f1a",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:53:07+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:mtatv-id": {
+      "urlHash": "ad802170722f972d2d3920e7",
+      "status": "http_error",
+      "checkedAt": "2026-12-15T21:53:07+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:mercyandtruthministriestelevision-jm": {
+      "urlHash": "6e109e59a8c721ba60d870d9",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:53:07+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:mtnatv-cl-sd": {
+      "urlHash": "e4585e7041482dfcbe270a04",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:53:07+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:munnaaru-mv": {
+      "urlHash": "e7c4950965581c1b544682b1",
+      "status": "invalid_media",
+      "checkedAt": "2026-12-15T21:53:07+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:muthingitv-ke": {
+      "urlHash": "c9aa7f957539820c2e652d00",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:53:08+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:muugitv-ke": {
+      "urlHash": "afe2781c7a8f9782208eaee4",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:53:08+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:mwangazatv-ke": {
+      "urlHash": "c2720a02f490de591710b6f3",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:53:09+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:myrighteoustv-cm-sd": {
+      "urlHash": "5fbf5904e4cc4304a082b138",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:53:09+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:namdharitv-in": {
+      "urlHash": "829ffee13614fb181aebd282",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:53:09+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:nazarenastv-pe": {
+      "urlHash": "c2808db78724ab684ed2243c",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:53:09+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:ndurumenitv-ke": {
+      "urlHash": "b90e2727981e572d4ebe318c",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:53:09+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:nesihatv-et": {
+      "urlHash": "02264c5f709de6689ec16b18",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:53:09+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:newfrontierstv-ng": {
+      "urlHash": "49d9916f42f196d4ff0195ef",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:53:09+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:newvisiontv-ng": {
+      "urlHash": "68247da0dc1b6543b58732be",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:53:09+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:ngradiotv-pr": {
+      "urlHash": "d211b60ecb2ec08ac1bd269f",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:53:09+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:nietatv-ml": {
+      "urlHash": "93aa1c02fe567682d1dc8db1",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:53:09+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:nlmtv-fr": {
+      "urlHash": "4eb42ff8653bda44e30bb505",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:53:09+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:noordubai-ae": {
+      "urlHash": "706ef92ead24d56e02d1f165",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:53:09+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:noortv-uk": {
+      "urlHash": "82f7c5530125f3a60f780e79",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:53:09+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:nouralkoddass-lb": {
+      "urlHash": "041ad2672f07a7ac4db15a98",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:53:09+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:nouralsharq-lb": {
+      "urlHash": "921113378e70ba77328c7544",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:53:09+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:nourelshabeb-lb": {
+      "urlHash": "b17ab2df535d62c4d8c009ec",
+      "status": "invalid_media",
+      "checkedAt": "2026-12-15T21:53:09+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:nourmariam-lb": {
+      "urlHash": "3f51ec09aeb00e18a28cd3df",
+      "status": "invalid_media",
+      "checkedAt": "2026-12-15T21:53:15+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:nourtv-ae": {
+      "urlHash": "309f899319104f85db2a6e17",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:53:15+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:noursat-lb": {
+      "urlHash": "2481ebd1b5f2d76ef738b2aa",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:53:15+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:noursatenglish-lb": {
+      "urlHash": "8d9551e81c909613016dc4b3",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:53:15+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:novotempo-br": {
+      "urlHash": "d72d5499dfe280a341735e99",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:53:15+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:nrbtv-us": {
+      "urlHash": "c18bd9d0db5b187d004e1153",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:53:15+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:nuevavidafm-pr": {
+      "urlHash": "7849d86700ed05d1169a1ac5",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:53:15+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:nuevotiempo-br": {
+      "urlHash": "ea77ca694f8fa34fb3dd89d1",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:53:15+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:ocntv-us-sd": {
+      "urlHash": "776594795afe3637380b65a0",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:53:15+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:omega-is": {
+      "urlHash": "e6b37721713fe4ab5c546821",
+      "status": "http_error",
+      "checkedAt": "2026-12-15T21:53:15+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:omidjavedan-us": {
+      "urlHash": "84e048feacf8079b3146b342",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:53:15+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:onetv-cd": {
+      "urlHash": "e79ac2bc529035b8034b94d1",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:53:15+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:padrepiotv-it": {
+      "urlHash": "da5709956725474ab401ad5d",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:53:15+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:paraisotv-pr": {
+      "urlHash": "a153d8861f809733e11d94b3",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:53:15+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:paroledivita-it": {
+      "urlHash": "1eb7733496005d88ca72b5ea",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:53:15+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:payamearameshtv-us": {
+      "urlHash": "17dfb687201b7c647467b164",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:53:16+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:payvandtv-ir": {
+      "urlHash": "190c0366cb4655ab39f7b9e6",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:53:21+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:peacetvalbanian-xk": {
+      "urlHash": "da8d6d4cb96d90c8b50a0ed3",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:53:21+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:peacetvbangla-ae": {
+      "urlHash": "4284525bc1f62768c865e414",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:53:21+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:peacetvchinese-ae": {
+      "urlHash": "a1aba098425bca77830be8f5",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:53:21+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:peacetvenglish-ae": {
+      "urlHash": "3798f05848206387d3e43513",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:53:21+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:peacetvurdu-ae": {
+      "urlHash": "307ba98b093be6ad7fcaab43",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:53:21+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:pemptousiatv-gr": {
+      "urlHash": "403af24279851e1874e7e378",
+      "status": "invalid_media",
+      "checkedAt": "2026-12-15T21:53:21+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:penielky-gt": {
+      "urlHash": "d33e01d8a6c0f27d7f165809",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:53:21+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:penielmusical-gt": {
+      "urlHash": "e48f072bd680eefda9c69731",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:53:21+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:penieltvbibliaabierta-gt": {
+      "urlHash": "e05ac4d2af43e8afe8bf12b4",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:53:22+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:penttv-gh": {
+      "urlHash": "1dfa02f1a37e109eee961382",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:53:22+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:phenomenallifetv-ng": {
+      "urlHash": "b2b34e92deadcaad635838a7",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:53:22+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:pillartv-ke": {
+      "urlHash": "484a5289f1b3aed9af73012d",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:53:22+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:plenitudtv-gt": {
+      "urlHash": "0ed68c6c2bc5cf2e381b764b",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:53:22+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:plovdivorthodoxtv-bg": {
+      "urlHash": "f8346bd78f57612c0249d7fa",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:53:23+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:pmcstv-gt": {
+      "urlHash": "25a022ecfe5e9deabf74dda8",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:53:23+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:pottadivinetvusa-us": {
+      "urlHash": "b768cba722fbe72e22dbe629",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:53:28+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:powertv-bj": {
+      "urlHash": "c782d0152af7e1091652e0a8",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:53:28+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:praisejesustowertv-ug": {
+      "urlHash": "4e4d953023d2a9df712eca6e",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:53:28+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:presenciatelevision-gt": {
+      "urlHash": "c73ed2fa8e8a20ef2f7c550b",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:53:28+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:proclamaciontv-ve": {
+      "urlHash": "a70ba03a2ff025dac4b4467f",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:53:28+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:ptltvnetwork-us": {
+      "urlHash": "d480b303a8c905761fabb37a",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:53:28+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:quovadistv-ca": {
+      "urlHash": "d0627d2e69af811f371a97cc",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:53:28+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:qurantv-ir": {
+      "urlHash": "f44708782caed59fcfdc9293",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:53:28+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:radiohogar-pa": {
+      "urlHash": "c43b14ecba665ac2fb69f918",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:53:28+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:radiosublimegraciatv-ar": {
+      "urlHash": "b59715e754fa29abf77c715d",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:53:28+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:radiotele4veh-ht": {
+      "urlHash": "e0924b8d354e0d7bb01d4bbe",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:53:29+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:radioteleamenfm-ht": {
+      "urlHash": "fc024efab80f5bf83c24f2e3",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:53:29+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:radioteleevangilesanslimite-ca": {
+      "urlHash": "9b60c79afb1c282091a62769",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:53:30+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:radiotelewisdom-us": {
+      "urlHash": "19b5a575d93739bed17f68ca",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:53:30+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:radiovidatv-gt": {
+      "urlHash": "824f56c501ecabe4ae107c8b",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:53:30+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:radiovisiondediosstereo-ni": {
+      "urlHash": "501084723f46bf92220d3c0b",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:53:30+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:radioytelevisioncrisoldelaalegria-mx": {
+      "urlHash": "779bf3ca1989c5fbacd7dbfb",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:53:35+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:radiomensajetv-us": {
+      "urlHash": "680857abf4f5f715cd894727",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:53:35+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:rasoulallahtv-ir": {
+      "urlHash": "8fa0e5957b0d2ce1ae3c68e0",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:53:35+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:redemptiontelevisionministry-za": {
+      "urlHash": "c54a98f74af3c7d5da224126",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:53:35+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:reformatv-ve": {
+      "urlHash": "52a01f94242562fdcf2d56f9",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:53:35+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:rhematv-gt": {
+      "urlHash": "450c2a08be6f9bc14589c904",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:53:35+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:rittv-br": {
+      "urlHash": "e5faf87fa23bff8fa79f2099",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:53:35+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:rlwtv-za": {
+      "urlHash": "a00103d8b790d00649767dac",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:53:35+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:rtjva-tg": {
+      "urlHash": "78d8fb6a86178a65d4fc113a",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:53:35+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:rtnchicago-us": {
+      "urlHash": "1b053b9f490d8891b35be6c9",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:53:35+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:rtvcatolica-sv": {
+      "urlHash": "469f01c36dea08d11e8fba09",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:53:35+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:rtvislam-ch": {
+      "urlHash": "c7f728df9a945e5c25cc4ffe",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:53:35+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:rtvpendimi-ch": {
+      "urlHash": "fe0a0959bf4e6d4cd52e6013",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:53:36+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:rtvc-ci": {
+      "urlHash": "c74138d55a4128b506e05296",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:53:36+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:rutctv-kr": {
+      "urlHash": "15259d426db1e10df8aca52b",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:53:36+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:sadaehaqtv-us": {
+      "urlHash": "2672e03aed0086b6a795135b",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:53:37+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:safeertv-uk": {
+      "urlHash": "2790a98576823f589032359a",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:53:43+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:safetv-us": {
+      "urlHash": "fc38061e157f9586fb02387d",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:53:43+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:salttv-ug": {
+      "urlHash": "5c314166a9d96347df2f9cd0",
+      "status": "timeout",
+      "checkedAt": "2026-12-15T21:53:43+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:salvaciontv-pr": {
+      "urlHash": "445ff609c39f0189d0304cbd",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:53:43+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:sanjosetv-cr": {
+      "urlHash": "66926f42d26610e2f38abf7c",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:53:43+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:sankhyatv-tt": {
+      "urlHash": "553a8b12231fd99eb5a3e6ec",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:53:43+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:sanskartv-in": {
+      "urlHash": "8eed805ac6d4dfb47846234f",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:53:43+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:sat7kids-cy": {
+      "urlHash": "6d88395ccb63af64c4da56f2",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:53:43+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:sat7pars-cy": {
+      "urlHash": "67115b03f694d1bf7f860bf2",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:53:44+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:sayaretv-ke": {
+      "urlHash": "b27c0d1e85904d997e21c39e",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:53:44+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:sbntv-us-sd": {
+      "urlHash": "3237214da7e99603c9a61332",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:53:44+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:sbntvinternational-us-sd": {
+      "urlHash": "d767efaec2bb1fbad4c30ebb",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:53:44+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:seraphimtv-za": {
+      "urlHash": "5c86e2e3de8212048a0112e1",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:53:44+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:shalomtv-sr": {
+      "urlHash": "51cdaeca5969729c94d3e5d8",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:53:44+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:shalom-in": {
+      "urlHash": "8512f08a45eb9c9690a061dc",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:53:44+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:shalomamerica-us": {
+      "urlHash": "24a13e5c092f22391a45b984",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:53:44+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:sharjah2-ae": {
+      "urlHash": "2a8356e21c0e6099b5ffe540",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:53:49+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:sharjahradioquran-ae": {
+      "urlHash": "4612058bc815a8b675f077f1",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:53:49+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:sharjahtv-ae": {
+      "urlHash": "631d54a01ce7359ad5d70863",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:53:49+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:shelanutv-il": {
+      "urlHash": "6963d87e91e40676063cb89b",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:53:49+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:shivalivetv-ch": {
+      "urlHash": "8da4c6c4dbb2fa3b1617ce5b",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:53:49+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:shoghakattv-am-sd": {
+      "urlHash": "bde5c38cf03078fc3e022262",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:53:49+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:shubhsandesh-in": {
+      "urlHash": "0dad60d796120ca9de2af936",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:53:49+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:sivantv-ch": {
+      "urlHash": "dbae7e62d5789af69658f272",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:53:49+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:smatogotv-tg": {
+      "urlHash": "d03e5e17bb68b4c2cbf8aecc",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:53:49+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:soatv-ke": {
+      "urlHash": "2078d44afe3a004cf6fa35de",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:53:49+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:sophiatv-de": {
+      "urlHash": "def5d608a87ee3a0512b53fb",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:53:49+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:sophiatvfrancais-de": {
+      "urlHash": "de9a965f59f736f1f52f4b1c",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:53:50+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:sperantatv-ro": {
+      "urlHash": "f4eed20c967af0e6ac01e4ff",
+      "status": "invalid_media",
+      "checkedAt": "2026-12-15T21:53:50+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:spiritofglorytv-ug": {
+      "urlHash": "00043eaeafdec2379c4820ed",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:53:50+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:spirittv-ug": {
+      "urlHash": "80701dd629e81243078232e1",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:53:50+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:spirittv-us": {
+      "urlHash": "e9163d5af283453b17eb100f",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:53:50+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:suborotv-lb": {
+      "urlHash": "1a30808b012c6cf595e563f6",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:54:08+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:sumtvlatino-us": {
+      "urlHash": "cd8c497f92ff2cf87cac6542",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:54:08+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:svbc2-in": {
+      "urlHash": "f25f857edea8c7bef1aa8ce7",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:54:08+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:svbc3-in": {
+      "urlHash": "431c7568ec7f0c2c7fae4e35",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:54:08+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:svbc4-in": {
+      "urlHash": "9f8d86b5297d18e0f36265ae",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:54:08+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:svbc-in": {
+      "urlHash": "fd572542ec60d6d750ac42e0",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:54:08+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:tabertv-sv": {
+      "urlHash": "3c411a81857fa244c8c81b90",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:54:08+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:taevastv7-fi": {
+      "urlHash": "0f7bbaf2b9b85475e79dc23b",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:54:08+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:taivastv7-fi": {
+      "urlHash": "86013481d99da0dd56756677",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:54:08+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:taroteame-es": {
+      "urlHash": "e976df2a62d48c42843328af",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:54:08+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:tarotvision-es": {
+      "urlHash": "c75bf5645fbad67d53a2d86b",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:54:09+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:tbnbaltia-ee": {
+      "urlHash": "2ac24c0f52b436eb7e9e39a7",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:54:09+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:tbn-us-east": {
+      "urlHash": "3a7d145eebda352f98ad0818",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:54:10+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:tbnespana-es": {
+      "urlHash": "49ba0bd64da18a3d12658430",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:54:10+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:tbninspire-us-sd": {
+      "urlHash": "f4866f55f0c37e3aedd2fca2",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:54:10+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:ktbndt3-us": {
+      "urlHash": "e4e500556d9248c7fa551447",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:54:11+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:tdvtv-hn": {
+      "urlHash": "c2540a8def455573a2f295cf",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:54:12+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:telelouange-ht": {
+      "urlHash": "fabf59676940ec86c0a65432",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:54:12+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:televid-co": {
+      "urlHash": "a6233e1a15e260e0b34dc09c",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:54:12+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:telebendicion-do": {
+      "urlHash": "409553d2429f8fc4e651bb8c",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:54:12+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:telefides-cr": {
+      "urlHash": "aa6dc8796918eeb37318060c",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:54:12+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:telepace1-it": {
+      "urlHash": "cc9fab82da76733b239af4c5",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:54:12+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:telepace2-it": {
+      "urlHash": "ff13b32544f0576c6936221e",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:54:12+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:telepace3-it": {
+      "urlHash": "b50a96de6c6d16cac8b5d1eb",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:54:12+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:telepace4-it": {
+      "urlHash": "a397a17df35034d2c14a6953",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:54:12+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:telepacenews-it": {
+      "urlHash": "2af4179ff73ec778ef595fa4",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:54:12+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:telepacetrento-it": {
+      "urlHash": "79bd05e71e49b885463faefe",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:54:12+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:telesandomenico-it": {
+      "urlHash": "d1d587a17a5e90338c6344a1",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:54:12+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:televida-cl": {
+      "urlHash": "a36d65dcfc116ded78787197",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:54:12+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:televisionconsciente-es": {
+      "urlHash": "bca64d704b80fb9807573cff",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:54:13+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:teveglobo-gt": {
+      "urlHash": "62af9aefb413d76cdcfa7de8",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:54:13+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:tevevidanetwork-us": {
+      "urlHash": "6bd9e0e4062a7b9e1d9a96b3",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:54:13+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:theislamicnetwork-tt": {
+      "urlHash": "5f768661ed44b53368b89d03",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:54:16+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:thekingdomsat-eg": {
+      "urlHash": "04d469fdfbb3ffc13510e546",
+      "status": "http_error",
+      "checkedAt": "2026-12-15T21:54:16+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:thenownetwork-us": {
+      "urlHash": "b4fdab6df49729ad97cc5dd9",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:54:16+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:thewordnetwork-us": {
+      "urlHash": "78796fc4cf0d2c9feb34f100",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:54:16+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:tne-cl": {
+      "urlHash": "cd3a6eb1b42257a82213e56a",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:54:16+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:toubatv-sn-sd": {
+      "urlHash": "74da4d1e260bc89266735635",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:54:16+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:towheedtv-ir": {
+      "urlHash": "d325948d95e76655400727d5",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:54:16+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:trece-es": {
+      "urlHash": "a7954da3e55cc97d63566faf",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:54:16+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:trinitychannel-us": {
+      "urlHash": "971a97d629b3bbf88bc1e89d",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:54:16+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:trinitytv-tt": {
+      "urlHash": "ed667965e0ad50e25547f0f1",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:54:16+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:triunfo969fm-pr": {
+      "urlHash": "fd84f235b8b1a3a192e51426",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:54:16+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:trusttv-ug": {
+      "urlHash": "155c2f5da7ca2a2fba0f5905",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:54:16+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:tuuniversotv-co": {
+      "urlHash": "33887af647e6ad6ff90d5e10",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:54:16+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:tv45-ni": {
+      "urlHash": "c7989cbf44726e3a02c6524a",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:54:16+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:tv2000-it": {
+      "urlHash": "bcc772793b1ec5f326f9cc0f",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:54:16+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:tvalbayane-ci": {
+      "urlHash": "b01c79b8ae48d654ebfe2014",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:54:16+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:tvaparecida-br": {
+      "urlHash": "3a550a7f5864d3079f30092a",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:54:34+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:tvcret-sv": {
+      "urlHash": "df5e7fb38a50e171dcadc255",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:54:34+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:tvestrella-hn": {
+      "urlHash": "ecd177efad8202aca290366f",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:54:34+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:tvevangelizar-br": {
+      "urlHash": "72e80ae0a5e40e1b3f5a98d5",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:54:34+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:tvfamille-mq": {
+      "urlHash": "b0d2d761a22e2917a62ee5c1",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:54:34+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:tvgetsemani-sv": {
+      "urlHash": "fe22b0a20a462dcae06d1c83",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:54:34+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:tvgideoes-br": {
+      "urlHash": "b61355c548e109ac1f0d1c42",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:54:34+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:tvleondejuda-sv": {
+      "urlHash": "e476e602c98b15dff0943d1e",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:54:34+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:tvmana1-pt": {
+      "urlHash": "f432b50c1cd2c087b0923ada",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:54:34+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:tvmana2-pt": {
+      "urlHash": "9eae0c95b71cb397c18ad831",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:54:34+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:tvmanaargentina-ar": {
+      "urlHash": "264d0b5076091e8150e28413",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:54:34+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:tvmanabrasil-pt": {
+      "urlHash": "8068dfa80fed3353d88c246c",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:54:34+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:tvmanaenglish-pt": {
+      "urlHash": "d48cf1b1aadf1d1d0959f72e",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:54:35+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:tvmanaespanhol-pt": {
+      "urlHash": "712e9272e0b557b392ba6ea4",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:54:35+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:tvmanamocambique-mz": {
+      "urlHash": "63e624c5897e295779ae00a2",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:54:36+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:tvmanarusskiy-pt": {
+      "urlHash": "067ddc647527f896b5886571",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:54:36+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:tvmaria-gt": {
+      "urlHash": "0bda6156536188b524ce1585",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:54:42+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:tvmuslimthailand-th": {
+      "urlHash": "fbcfd416ad81b93550815b81",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:54:42+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:tvpadrecicero-br": {
+      "urlHash": "b5a00c62f11ad0a0772b6f39",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:54:42+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:tvterceiroanjo-br": {
+      "urlHash": "26f34869a8ee67dcffa62459",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:54:42+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:tvuniversal-br": {
+      "urlHash": "fbf4b0c1a6e9bb113efbc3f4",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:54:42+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:tvca-sv": {
+      "urlHash": "cef2f4f06960526f5728ad74",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:54:42+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:tvcaribgospel-sx": {
+      "urlHash": "221b3212c8c78dd8118c53a8",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:54:42+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:unifetv-ar": {
+      "urlHash": "4a0bcec9aa9771cc0d1e7c56",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:54:42+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:unifetv-pe": {
+      "urlHash": "239024b768aab4fcfcfa7eba",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:54:43+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:urbancristtv2-do": {
+      "urlHash": "2d343f93b60fbb5fbfea1c3f",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:54:43+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:urbancristtv-do": {
+      "urlHash": "92f2b66a6e7173a0a4cd58b1",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:54:43+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:urejeshotvafrica-ke": {
+      "urlHash": "390060e4a5ca37c6eb85433d",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:54:43+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:velayattvnetwork-us": {
+      "urlHash": "20b41bb42872643da34b486a",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:54:43+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:visionlatina-pa": {
+      "urlHash": "f38a5ae48f97b4ab2a37aad5",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:54:44+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:kvtndt1-us": {
+      "urlHash": "337eb6740d4001430c03a5cc",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:54:44+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:vtvcanal17-bo": {
+      "urlHash": "dfcff3d737f9186dc193722d",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:54:44+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:w14dkd1-us": {
+      "urlHash": "02e7ffa7150cb60af8f182c4",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:54:54+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:waytv-pt": {
+      "urlHash": "37d514dd94574522276f3cad",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:54:54+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:wbstv-kr": {
+      "urlHash": "cce5806c6acf22add0ed4d68",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:54:54+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:wdwldt1-pr": {
+      "urlHash": "424e216f18e0576e742abc10",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:54:54+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:wecn-pr": {
+      "urlHash": "e3b1ad0a4165148a35f3fe13",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:54:54+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:wholewordtv-ng": {
+      "urlHash": "e2e864e072e26758811f76d7",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:54:55+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:wisehumantv-ir": {
+      "urlHash": "66956c674585af3d92d76bb9",
+      "status": "not_found",
+      "checkedAt": "2026-12-15T21:54:54+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:wlmb-us": {
+      "urlHash": "5d9c6fa917274b70aa8fd373",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:54:54+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:wwxydt3-pr": {
+      "urlHash": "3d3f0cd27a634d2d04e6f5f7",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:54:54+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:yadahtv-zw": {
+      "urlHash": "7d43e9591f73b893548bd31b",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:54:54+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:younibmediatv-ke": {
+      "urlHash": "7b89c24820986d96d181f4c0",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:54:54+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:zainabiachannel-in": {
+      "urlHash": "4bc8015fc6cc4c0c743e9a3b",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:54:54+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:zbbhakti-in": {
+      "urlHash": "0c309ce5e768dda451a327fe",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:54:54+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:zoevisiontv-gt": {
+      "urlHash": "24b68389c271276cb3970702",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T21:54:54+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:glas-ua": {
+      "urlHash": "1d577985a3f689120573045c",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:54:55+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:kabbalatv-ru": {
+      "urlHash": "f9d0f2a7b1e8aad1a31f600f",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:54:55+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:muzsoyuz-ru": {
+      "urlHash": "0742d0625db6f8f24ed2d524",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:55:00+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:hopechannelrussia-ru": {
+      "urlHash": "75f7a0266d97672e1e4ef659",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:55:00+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:hopechannelukraine-ua": {
+      "urlHash": "05b1eea36e1d3600cc19c94c",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:55:00+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:soyuz-ru": {
+      "urlHash": "f227372560b96e97099d003e",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:55:00+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:spas-ru": {
+      "urlHash": "63c2117fef60ab5a85d321b6",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T21:55:00+00:00",
+      "failures": 1
+    },
+    "catalog:cristianos-canales:3abnrussia-ru": {
+      "urlHash": "4f0845fd1842583d699b3853",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:55:00+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:huzurtv-ru": {
+      "urlHash": "27f722f9898a42047f2fe8fb",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:55:00+00:00",
+      "failures": 0
+    },
+    "catalog:cristianos-canales:wxtv-tw": {
+      "urlHash": "81f6ec18fcb06d8ab236550f",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T21:55:00+00:00",
       "failures": 0
     }
   },
   "cursor": {
     "live": 25
   },
-  "lastRunAt": "2026-12-15T01:55:44+00:00"
+  "lastRunAt": "2026-12-15T21:56:17+00:00"
 }

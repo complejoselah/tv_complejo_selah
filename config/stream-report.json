@@ -1,17 +1,1416 @@
 {
-  "generatedAt": "2026-12-15T01:55:44+00:00",
-  "checked": 25,
+  "generatedAt": "2026-12-15T21:56:17+00:00",
+  "checked": 897,
   "changes": [],
   "unresolved": [
     {
-      "key": "tv:5tv.ar",
+      "key": "tv:Canal6Posadas.ar",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "tv:Canal9RioCuarto.ar",
+      "status": "http_error",
+      "failures": 1
+    },
+    {
+      "key": "tv:CorrientesTV.ar",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "tv:T5Satelital.ar",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "tv:TelePosadas.ar",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:noticias-ar:latina-tv",
+      "status": "http_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:musica-relax:latina-tv-musica-relax",
+      "status": "http_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:3abntvuganda-ug",
+      "status": "timeout",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:aastha-in",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:abalfadhltv-ir",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:actstv-uk",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:adbtv-pt",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:adoramtv-do",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:africatv2-tz",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:africatv3-ng",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:ahlulbayttv-uk",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:alhakikatv-jo",
+      "status": "http_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:almaalitv-kw",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:almaareftv-qa",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:almouridiyyahtv-sn-sd",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:alquranalkareemtv-sa",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:alrafidaintv-tr",
+      "status": "http_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:alsunnahalnabawiyahtv-sa",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:alaimmatv-iq",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:alimantv-id",
+      "status": "invalid_media",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:alerthalnabawichannel-jo",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:alfaomegatv-ro",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:alfathatfaltv-eg",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:alfathsonnahtv-eg",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:alfathtv-eg",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:alientovision-us",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:alkawthartv-ir",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:alkerazatv-us",
+      "status": "invalid_media",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:alphaetomegatv-ci",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:angeltv-in-africa",
+      "status": "http_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:angeltv-in-america",
+      "status": "http_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:angeltv-in-arabia",
+      "status": "http_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:angeltv-in-australia",
+      "status": "http_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:angeltv-in-chinese",
+      "status": "http_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:angeltv-in-fareast",
+      "status": "http_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:angeltv-in-hebrew",
+      "status": "http_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:angeltv-in-india",
+      "status": "http_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:angeltv-in-portuguese",
+      "status": "http_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:angeltv-in-spanish",
+      "status": "http_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:arboldevidatv-sv",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:asfiyahitv-sn-sd",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:audaztv-ve",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:aviationtv-ke",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:avivamientotv-do",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:bayyinattv-iq",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:benietv-ci",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:bichritv-sn-sd",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:aaseervathamtv-in",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:ewtnbonumtv-hu",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:btltv-ke",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:bxinspire-us",
+      "status": "http_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:canal21-ni",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:canal27-gt",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:canal29tva-bo-sd",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:canal65-sv",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:jesustv-gt",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:canaliglesialuzyverdad-gt",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:canalpeniel-gt",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:canaltvradiomayatgba-gt",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:candelariatv-gt",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:caribbeangospeltv-jm",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:cccoaspiretv-ug",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:ccpvtelevision-cd",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:cdminternacional-pr",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:ch4teen-kw-sd",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:chabibatv-sn",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:channeldivya-in",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:clergytv-ke",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:cloveworldtv-ng",
+      "status": "http_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:cni-gt",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:compassiontv-cd",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:coptictv-eg",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:cristianatv-es",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:cristotv-gt",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:daawahtv-tr",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:dacwatv-ke",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:daystartv-us-sd",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:dhammatv-id",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:dhammasaphatv-vn",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:divinamourtv-ci",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:dnjtv-pr",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:dunamistv-ng",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:ebntelevision-pr",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:ebntv-ke",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:efesotelevision-mx",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:elroitv-gt",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:elevatetv-ke",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:elijahtv-gh-sd",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:elshaddaitelevisionnetwork-uk",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:emanchannel-uk",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:emmanueltv-ng-sd",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:enlace-cr",
+      "status": "timeout",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:espiritusantoyfuegotv-gt",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:eternallifetvnetwork-us",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:exploitstv-ci-sd",
+      "status": "timeout",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:expresiontv-gt",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:fajartv-id",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:farmodatv-iq",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:feviviente-gt",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:ficoatv-ec",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:firetv-gh-sd",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:franchstv-gt",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:freedomexperiencetv-ug",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:ftvtelevisionfamiliar-sv",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:globalbuddhistnetwork-us",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:genesistelevision-us",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:giovannipaolotv-it",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:gnftv-za",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:goodshepherdtv-in",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:goodtv-kr",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:grantv-hu",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:gsgtv-sv",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:guguddetv-ug",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:harvesttvkeralam-in",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:heavenboundtv-ke",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:hilaaltv-za",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:hisgracetv-ke",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:hktv-pk",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:holygodtv-fr",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:hope4lifetv-us",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:hopechannelaustralia-au",
+      "status": "invalid_media",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:hopechannelgerman-de",
+      "status": "invalid_media",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:hopechannelghana-gh",
+      "status": "invalid_media",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:hopechannelindia-in",
+      "status": "invalid_media",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:hopechannelnorway-no",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:iamchannel-id",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:ictv-ke",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:imantv-us-sd",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:impacttvnetwork-us-sd",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:impdtv-br",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:inctv-ph",
+      "status": "http_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:inmaculadatv-hn",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:iplustv-in",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:iqratv-uk-sd",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:islamchannel-uk",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:islamchannelurdu-uk",
+      "status": "timeout",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:imtv-sn",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:itssupernaturalnetwork-us",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:jazmintv-do",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:jcmtv-ke",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:jehovanissi-gt",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:jehovatv-hn",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:jewishlifetelevision-us",
+      "status": "http_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:jn19-pe",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:jubilotv-gt",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:kalemehtv-uk-sd",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:kanal10asia-se",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:kicctv-uk",
+      "status": "timeout",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:kkrtv-dk",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:kto-fr",
+      "status": "http_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:lavozdemaria-do-sd",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:lampfalltv-sn-sd",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:lbfdrtv-cd",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:lifetv-in",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:lifestyletv-se",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:llbnhislight-us",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:llbntvarabic-us",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:llbntvchinese-us",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:llbntvkorean-us",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:llbntvlatino-us",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:llbntvsouthasia-us",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:kdocdt7-us",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:livingfaithtv-us",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:lmtvfrench-ci",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:logostv-es",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:logostvestudio-es",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:logostvkids-es",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:loveworldasia-ng",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:loveworldcasa-ng",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:loveworldeuro-ng",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:loveworlditalia-ng",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:loveworldxp-ng",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:mabeshtv-gh-sd",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:madhatv-in",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:maranathatv-gh-sd",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:mariaplusvisionmedjugorje-ba",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:mastervideo-pr",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:medjugorjeitaliatv-it",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:metanoiatv-cd",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:mgitv-id",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:mhoneshraddha-in",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:minfavtv-pa",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:misatv-ro",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:mishapivoicetv-cd",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:missiontv-us",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:mmctvusa-us",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:mogpatvplus-gh-sd",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:mohabattv-ir",
+      "status": "invalid_media",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:mohabattv-us",
+      "status": "invalid_media",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:montemaria-mx",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:moregracetv-ng",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:mouridetv-sn",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:mta1world-uk",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:mta2europe-uk",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:mta6asia-uk",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:mta7asia-uk",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:mtatv-id",
+      "status": "http_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:munnaaru-mv",
+      "status": "invalid_media",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:muugitv-ke",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:mwangazatv-ke",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:myrighteoustv-cm-sd",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:nazarenastv-pe",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:ndurumenitv-ke",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:nesihatv-et",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:newfrontierstv-ng",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:ngradiotv-pr",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:nietatv-ml",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:nlmtv-fr",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:nourelshabeb-lb",
+      "status": "invalid_media",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:nourmariam-lb",
+      "status": "invalid_media",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:nuevavidafm-pr",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:omega-is",
+      "status": "http_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:omidjavedan-us",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:onetv-cd",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:paroledivita-it",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:peacetvalbanian-xk",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:pemptousiatv-gr",
+      "status": "invalid_media",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:phenomenallifetv-ng",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:pillartv-ke",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:plenitudtv-gt",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:pmcstv-gt",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:presenciatelevision-gt",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:proclamaciontv-ve",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:quovadistv-ca",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:qurantv-ir",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:radiosublimegraciatv-ar",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:radioteleamenfm-ht",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:radiotelewisdom-us",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:radiovisiondediosstereo-ni",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:radioytelevisioncrisoldelaalegria-mx",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:radiomensajetv-us",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:rasoulallahtv-ir",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:redemptiontelevisionministry-za",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:rtnchicago-us",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:rtvislam-ch",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:sadaehaqtv-us",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:safetv-us",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:salttv-ug",
+      "status": "timeout",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:sayaretv-ke",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:sbntv-us-sd",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:shalomamerica-us",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:sharjahtv-ae",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:shoghakattv-am-sd",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:smatogotv-tg",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:soatv-ke",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:sperantatv-ro",
+      "status": "invalid_media",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:spiritofglorytv-ug",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:tabertv-sv",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:tarotvision-es",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:tbninspire-us-sd",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:tdvtv-hn",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:telefides-cr",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:telepacenews-it",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:thekingdomsat-eg",
+      "status": "http_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:tne-cl",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:toubatv-sn-sd",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:towheedtv-ir",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:trinitytv-tt",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:trusttv-ug",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:tvalbayane-ci",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:tvevangelizar-br",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:tvgideoes-br",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:tvmanaargentina-ar",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:tvmaria-gt",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:tvca-sv",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:urbancristtv2-do",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:urbancristtv-do",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:urejeshotvafrica-ke",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:vtvcanal17-bo",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:waytv-pt",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:wbstv-kr",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:wdwldt1-pr",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:wisehumantv-ir",
+      "status": "not_found",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:hopechannelukraine-ua",
+      "status": "network_error",
+      "failures": 1
+    },
+    {
+      "key": "catalog:cristianos-canales:spas-ru",
       "status": "network_error",
       "failures": 1
     }
   ],
   "statusCounts": {
-    "unverifiable": 3,
-    "hls_ok": 21,
-    "network_error": 1
+    "unverifiable": 149,
+    "hls_ok": 468,
+    "not_found": 109,
+    "http_error": 23,
+    "network_error": 129,
+    "timeout": 6,
+    "invalid_media": 13
   }
 }
