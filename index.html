@@ -13,6 +13,7 @@
   <link rel="stylesheet" href="assets/vendor/videojs/video-js.min.css">
   <link rel="stylesheet" href="assets/style.css?v=18" />
 
+<style>#streamStatus{position:absolute;top:100%;left:12px;right:12px;padding:10px;background:rgba(0,0,0,.85);border-radius:10px;pointer-events:none}#streamStatus:empty{display:none}.hudRight{flex-wrap:wrap}@media(max-width:800px){.hud{flex-wrap:wrap}.hudRight{width:100%;justify-content:center}}</style>
 </head>
 
 <body>
@@ -117,13 +118,16 @@
   <div id="player" aria-hidden="true">
     <!-- HUD -->
     <div id="playerHud" class="hud" role="toolbar" aria-label="Controles del reproductor">
-      <button id="btnBack" class="hudBtn" type="button" aria-label="Volver">⬅ Volver</button>
+      
+        <span id="streamStatus" role="status" aria-live="polite"></span>
+        <button id="btnBack" class="hudBtn" type="button" aria-label="Volver">⬅ Volver</button>
 
       <div class="hudCenter" aria-live="polite" aria-atomic="true">
         <div id="nowPlaying" class="nowPlaying">Canal</div>
       </div>
 
       <div class="hudRight">
+        <button id="btnRetryStream" class="hudBtn" type="button">Reintentar</button>
         <button id="btnSound" class="hudBtn" type="button" aria-label="Activar sonido">Activar sonido</button>
         <button id="btnGrid" class="hudBtn" type="button" aria-label="Abrir grilla">⧉ Grilla</button>
         <button id="btnPrev" class="hudBtn" type="button" aria-label="Canal anterior">⟵ Anterior</button>
@@ -174,6 +178,7 @@
   <script src="assets/tv-navigation.js?v=18"></script>
 
   <!-- app.js SIEMPRE después de Video.js -->
-  <script src="assets/app.js?v=18"></script>
+  <script src="assets/stream-resilience.js?v=1"></script>
+  <script src="assets/app.js?v=19"></script>
 </body>
 </html>
