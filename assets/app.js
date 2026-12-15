@@ -64,6 +64,7 @@ let isCurrentYouTube = false;
 
 /* --- video.js --- */
 let vjsPlayer = null;
+let activeRecovery = null;
 
 /* --- Series view state --- */
 let currentSeries = null;      // objeto serie seleccionado
@@ -232,7 +233,11 @@ function exitFullscreenSafe(){
   }catch{}
 }
 
-function stopPlayers(){
+function stopPlayers(keepRecovery=false){
+  if(activeRecovery){
+    if(keepRecovery) activeRecovery.detach();
+    else { activeRecovery.stop(); activeRecovery=null; }
+  }
   const iframe = $("iframePlayer");
   if(iframe){
     iframe.src = "";
@@ -417,18 +422,33 @@ function unlockYoutubeAudioNow(){
 }
 
 /* ============ PLAY ============ */
-function playChannelByIndex(idx){
+function playChannelByIndex(idx, recovery=null){
   if(!PLAYLIST.length) return;
 
   if(idx < 0) idx = PLAYLIST.length - 1;
   if(idx >= PLAYLIST.length) idx = 0;
   currentIndex = idx;
 
-  const ch = PLAYLIST[currentIndex];
+  const original = PLAYLIST[currentIndex];
+  if(recovery && recovery.session !== activeRecovery) return;
+  if(!recovery && window.SelahRecovery){
+    stopPlayers();
+    openPlayer();
+    activeRecovery = new window.SelahRecovery.Session({
+      item: original,
+      onSource: (source, position, session) => playChannelByIndex(idx, {source, position, session}),
+      onStatus: text => { const el=$("streamStatus"); if(el) el.textContent=text; if(text) showHudAndArmTimer(true); else if(isPlayerOpen()) showHudAndArmTimer(false); },
+      refresh: refreshRecoveryItem
+    });
+    activeRecovery.start();
+    return;
+  }
+  const ch = recovery ? {...original, ...recovery.source} : original;
   setNowPlaying(`${ch.name || "Reproduciendo"} (${currentIndex+1}/${PLAYLIST.length})`);
 
-  stopPlayers();
+  stopPlayers(!!recovery);
   openPlayer();
+  if($("streamStatus")) $("streamStatus").textContent="";
 
   const type = normalizeType(ch);
 
@@ -496,8 +516,12 @@ function playChannelByIndex(idx){
     type === "audio" ? "audio/mpeg" :
     "";
 
+  if(recovery) recovery.session.attach(player);
   player.src([{ src: ch.url, type: srcType }]);
-  player.play().catch(()=>{});
+  const playResult=player.play();
+  if(playResult && playResult.catch) playResult.catch(error => {
+    if(recovery) recovery.session.autoplayError(error);
+  });
 
   showHudAndArmTimer(false);
   setTimeout(() => $("btnBack")?.focus(), 120);
@@ -747,6 +771,7 @@ function renderEpisodeView(catId, seriesId){
 
   // playlist = episodios para poder usar next/prev/grilla
   PLAYLIST = eps.map(ep => ({
+    ...ep,
     name: ep.name,
     url: ep.url,
     icon: ep.icon || series.icon || "assets/logo-header.png",
@@ -881,25 +906,13 @@ $("btnDetailPlay")?.addEventListener("click", () => {
   if(!item) return;
 
   const type = normalizeType(item);
-  if(type === "web"){
-    openPlayer();
-    stopPlayers();
-    const iframe = $("iframePlayer");
-    iframe.allow = "autoplay; fullscreen; encrypted-media";
-    iframe.src = item.url;
-    iframe.style.display = "block";
-    setNowPlaying(item.name || "Web");
-    showHudAndArmTimer(false);
-    return;
-  }
-
   const cat = findCategoryById(catId);
   PLAYLIST = buildPlaylistFromCategory(cat);
   const idx = PLAYLIST.findIndex(x => x.url === item.url && x.name === item.name);
   if(idx >= 0) playChannelByIndex(idx);
   else {
     // fallback: reproducir directo como single
-    PLAYLIST = [{ name:item.name, url:item.url, icon:item.icon, desc:item.desc, type: normalizeType(item), category: cat?.name || "" }];
+    PLAYLIST = [{ ...item, type: normalizeType(item), category: cat?.name || "" }];
     playChannelByIndex(0);
   }
 });
@@ -931,6 +944,8 @@ document.addEventListener("keydown", (e) => {
 
 /* ============ LOAD CONFIG (multi-path) ============ */
 const CONFIG_CANDIDATES = [
+  "https://raw.githubusercontent.com/complejoselah/tv_complejo_selah/main/config/channels.json",
+  "config/channels.json",
   "config/channels.enriched.json",       
   "config/channels.with_assets.json",
   "config/channels.json",
@@ -941,15 +956,43 @@ function looksLikeCfg(obj){
   return obj && typeof obj === "object" && Array.isArray(obj.categories);
 }
 
+let lastRecoveryRefresh=0;
+function recoveryItem(cfg, key){
+  if(!key)return null;
+  for(const category of cfg?.categories || []) for(const item of category.items || []){
+    if(item.sourceKey===key)return item;
+    for(const episode of item.episodes || [])if(episode.sourceKey===key)return episode;
+  }
+  return null;
+}
+async function refreshRecoveryItem(item){
+  if(Date.now()-lastRecoveryRefresh>30000){
+    const controller=new AbortController();const timer=setTimeout(()=>controller.abort(),10000);
+    try{
+      const response=await fetch(CONFIG_CANDIDATES[0]+"?v="+Date.now(),{cache:"no-store",signal:controller.signal});
+      if(response.ok){const cfg=await response.json();if(looksLikeCfg(cfg)){CFG=cfg;lastRecoveryRefresh=Date.now();}}
+    }finally{clearTimeout(timer);}
+  }
+  return recoveryItem(CFG,item.sourceKey);
+}
+$("btnRetryStream")?.addEventListener("click",()=>{if(activeRecovery)activeRecovery.retry();});
 async function loadFirstValidConfig(){
   for(const url of CONFIG_CANDIDATES){
     try{
-      const r = await fetch(url + "?v=" + Date.now(), { cache: "no-store" });
+      const controller=new AbortController();
+      const timeout=setTimeout(()=>controller.abort(),10000);
+      let r;
+      try{r=await fetch(url + "?v=" + Date.now(), { cache: "no-store", signal:controller.signal });}
+      finally{clearTimeout(timeout);}
       if(!r.ok) continue;
       const cfg = await r.json();
-      if(looksLikeCfg(cfg)) return cfg;
+      if(looksLikeCfg(cfg)){
+        try{localStorage.setItem("selah:lastGoodCatalog",JSON.stringify(cfg));}catch{}
+        return cfg;
+      }
     }catch{}
   }
+  try{const saved=JSON.parse(localStorage.getItem("selah:lastGoodCatalog"));if(looksLikeCfg(saved))return saved;}catch{}
   throw new Error("No se pudo cargar ningún channels.json válido.");
 }
 
