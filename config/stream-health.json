@@ -1,0 +1,158 @@
+{
+  "entries": {
+    "tv:Telefe.ar": {
+      "urlHash": "b2c5e58e1a00659a174b410c",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T01:55:29+00:00",
+      "failures": 0
+    },
+    "tv:ElTrece.ar": {
+      "urlHash": "80efe2afe3d22689fa6f0dd2",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T01:55:29+00:00",
+      "failures": 0
+    },
+    "tv:AmericaTV.ar": {
+      "urlHash": "dfb2bfe4962656d85d754874",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T01:55:29+00:00",
+      "failures": 0
+    },
+    "tv:TVPublica.ar": {
+      "urlHash": "3a690352373d5c8bb5f81733",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T01:55:29+00:00",
+      "failures": 0
+    },
+    "tv:TN.ar": {
+      "urlHash": "fca968b5ee885a4e25815a46",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T01:55:29+00:00",
+      "failures": 0
+    },
+    "tv:A24.ar": {
+      "urlHash": "a0705a2172f8b567ea0b43e7",
+      "status": "unverifiable",
+      "checkedAt": "2026-12-15T01:55:29+00:00",
+      "failures": 0
+    },
+    "tv:Canal26.ar": {
+      "urlHash": "7ecfd14bf844e7a4144e650c",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T01:55:29+00:00",
+      "failures": 0
+    },
+    "tv:ESPNPremium.ar": {
+      "urlHash": "463022afb3013357e561e812",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T01:55:29+00:00",
+      "failures": 0
+    },
+    "tv:TyCSportsFan.ar": {
+      "urlHash": "20ec4a4ef1f189091a9be01a",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T01:55:29+00:00",
+      "failures": 0
+    },
+    "tv:247CanaldeNoticias.ar": {
+      "urlHash": "1269b3957dab9a86f72ec36c",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T01:55:29+00:00",
+      "failures": 0
+    },
+    "tv:5tv.ar": {
+      "urlHash": "9a49a9b9d24e62ccab00bca6",
+      "status": "network_error",
+      "checkedAt": "2026-12-15T01:55:29+00:00",
+      "failures": 1
+    },
+    "tv:ABTVBariloche.ar": {
+      "urlHash": "cc9c9ba0139c1e8f3d165b56",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T01:55:30+00:00",
+      "failures": 0
+    },
+    "tv:AgrotendenciaTV.cr": {
+      "urlHash": "53493faeceafece3f589769a",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T01:55:31+00:00",
+      "failures": 0
+    },
+    "tv:AiredeSantaFe.ar": {
+      "urlHash": "705bb0c21b78009750359932",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T01:55:31+00:00",
+      "failures": 0
+    },
+    "tv:AlternaTV.ar": {
+      "urlHash": "1b5a6bb0279e69e608c769fd",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T01:55:31+00:00",
+      "failures": 0
+    },
+    "tv:AnimeZoneTV.do": {
+      "urlHash": "21031b2a22d6951396f1ca95",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T01:55:31+00:00",
+      "failures": 0
+    },
+    "tv:ArgentinisimaSatelital.ar": {
+      "urlHash": "b209f39bf57615f0d89266e4",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T01:55:36+00:00",
+      "failures": 0
+    },
+    "tv:AXN.ar": {
+      "urlHash": "16d843aebaa79bed8e2df119",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T01:55:36+00:00",
+      "failures": 0
+    },
+    "tv:AzaharesRadiovisualMultimedia.ar": {
+      "urlHash": "8a3808bddc432197bfb49185",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T01:55:36+00:00",
+      "failures": 0
+    },
+    "tv:BeatsRadio.ar": {
+      "urlHash": "8383028a0e21d16f809f73a7",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T01:55:36+00:00",
+      "failures": 0
+    },
+    "tv:BragadoTV.ar": {
+      "urlHash": "26e93b42a009e80fe1226ef5",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T01:55:36+00:00",
+      "failures": 0
+    },
+    "tv:BVC.ar": {
+      "urlHash": "1b8540dec87ffede6123d212",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T01:55:36+00:00",
+      "failures": 0
+    },
+    "tv:CableImagenArmstrong.ar": {
+      "urlHash": "df60daf397d5ecb914bd3a89",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T01:55:36+00:00",
+      "failures": 0
+    },
+    "tv:Cadena103TV.ar": {
+      "urlHash": "c0364b90cb34d4c28419a554",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T01:55:36+00:00",
+      "failures": 0
+    },
+    "tv:Canal10Goya.ar": {
+      "urlHash": "edcfe98e1b738958dc37629c",
+      "status": "hls_ok",
+      "checkedAt": "2026-12-15T01:55:36+00:00",
+      "failures": 0
+    }
+  },
+  "cursor": {
+    "live": 25
+  },
+  "lastRunAt": "2026-12-15T01:55:44+00:00"
+}

@@ -1,0 +1,17 @@
+{
+  "generatedAt": "2026-12-15T01:55:44+00:00",
+  "checked": 25,
+  "changes": [],
+  "unresolved": [
+    {
+      "key": "tv:5tv.ar",
+      "status": "network_error",
+      "failures": 1
+    }
+  ],
+  "statusCounts": {
+    "unverifiable": 3,
+    "hls_ok": 21,
+    "network_error": 1
+  }
+}

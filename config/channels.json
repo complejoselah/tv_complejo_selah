@@ -86,7 +86,8 @@
             "status": "hls_segmentos_verificados"
           },
           "sourceKey": "tv:Telefe.ar",
-          "contentKind": "live"
+          "contentKind": "live",
+          "fallbacks": []
         },
         {
           "name": "El Trece",
@@ -105,7 +106,7 @@
             {
               "url": "http://190.108.83.69:8000/play/a01d/index.m3u8",
               "type": "hls",
-              "verifiedAt": "2026-12-14T22:42:38.679847+00:00"
+              "verifiedAt": "2026-12-15T01:55:38+00:00"
             }
           ]
         },
@@ -125,7 +126,8 @@
             "status": "hls_segmentos_verificados"
           },
           "sourceKey": "tv:AmericaTV.ar",
-          "contentKind": "live"
+          "contentKind": "live",
+          "fallbacks": []
         },
         {
           "name": "TV Pública - En vivo",
@@ -143,7 +145,8 @@
             "status": "hls_reproduccion_verificada"
           },
           "sourceKey": "tv:TVPublica.ar",
-          "contentKind": "live"
+          "contentKind": "live",
+          "fallbacks": []
         },
         {
           "name": "TN - En vivo",
@@ -157,7 +160,8 @@
             "status": "hls_segmentos_verificados"
           },
           "sourceKey": "tv:TN.ar",
-          "contentKind": "live"
+          "contentKind": "live",
+          "fallbacks": []
         },
         {
           "id": "iptv-a24-ar",
@@ -176,7 +180,8 @@
             "status": "hls_segmentos_verificados"
           },
           "sourceKey": "tv:A24.ar",
-          "contentKind": "live"
+          "contentKind": "live",
+          "fallbacks": []
         },
         {
           "name": "Canal 26",
@@ -190,7 +195,8 @@
             "status": "hls_segmentos_verificados"
           },
           "sourceKey": "tv:Canal26.ar",
-          "contentKind": "live"
+          "contentKind": "live",
+          "fallbacks": []
         },
         {
           "id": "iptv-espnpremium-ar",
@@ -204,7 +210,8 @@
             "status": "hls_reproduccion_verificada"
           },
           "sourceKey": "tv:ESPNPremium.ar",
-          "contentKind": "live"
+          "contentKind": "live",
+          "fallbacks": []
         },
         {
           "id": "iptv-tycsportsfan-ar",
@@ -218,7 +225,8 @@
             "status": "hls_reproduccion_verificada"
           },
           "sourceKey": "tv:TyCSportsFan.ar",
-          "contentKind": "live"
+          "contentKind": "live",
+          "fallbacks": []
         },
         {
           "id": "iptv-247canaldenoticias-ar",
@@ -232,7 +240,8 @@
             "status": "hls_segmentos_verificados"
           },
           "sourceKey": "tv:247CanaldeNoticias.ar",
-          "contentKind": "live"
+          "contentKind": "live",
+          "fallbacks": []
         },
         {
           "id": "iptv-5tv-ar",
@@ -267,7 +276,8 @@
             "status": "hls_segmentos_verificados"
           },
           "sourceKey": "tv:ABTVBariloche.ar",
-          "contentKind": "live"
+          "contentKind": "live",
+          "fallbacks": []
         },
         {
           "id": "iptv-agrotendenciatv-cr",
@@ -281,7 +291,8 @@
             "status": "hls_segmentos_verificados"
           },
           "sourceKey": "tv:AgrotendenciaTV.cr",
-          "contentKind": "live"
+          "contentKind": "live",
+          "fallbacks": []
         },
         {
           "id": "iptv-airedesantafe-ar",
@@ -295,7 +306,8 @@
             "status": "hls_segmentos_verificados"
           },
           "sourceKey": "tv:AiredeSantaFe.ar",
-          "contentKind": "live"
+          "contentKind": "live",
+          "fallbacks": []
         },
         {
           "id": "iptv-alternatv-ar",
@@ -314,7 +326,7 @@
             {
               "url": "https://tv.alterna.ar/web/live.m3u8",
               "type": "hls",
-              "verifiedAt": "2026-12-14T22:42:48.221140+00:00"
+              "verifiedAt": "2026-12-15T01:55:40+00:00"
             }
           ]
         },
@@ -330,7 +342,8 @@
             "status": "hls_segmentos_verificados"
           },
           "sourceKey": "tv:AnimeZoneTV.do",
-          "contentKind": "live"
+          "contentKind": "live",
+          "fallbacks": []
         },
         {
           "name": "Argentinisima",
@@ -344,7 +357,8 @@
             "status": "hls_segmentos_verificados"
           },
           "sourceKey": "tv:ArgentinisimaSatelital.ar",
-          "contentKind": "live"
+          "contentKind": "live",
+          "fallbacks": []
         },
         {
           "id": "iptv-axn-ar",
@@ -363,12 +377,12 @@
             {
               "url": "http://138.121.15.230:9002/AXN/index.m3u8",
               "type": "hls",
-              "verifiedAt": "2026-12-14T22:47:06.075271+00:00"
+              "verifiedAt": "2026-12-15T01:55:42+00:00"
             },
             {
               "url": "http://190.93.224.42/AXN/index.m3u8",
               "type": "hls",
-              "verifiedAt": "2026-12-14T22:47:06.075271+00:00"
+              "verifiedAt": "2026-12-15T01:55:43+00:00"
             },
             {
               "url": "https://streaming.onnethn.com/AXN_HD/playlist.m3u8",
@@ -394,7 +408,8 @@
             "status": "hls_segmentos_verificados"
           },
           "sourceKey": "tv:AzaharesRadiovisualMultimedia.ar",
-          "contentKind": "live"
+          "contentKind": "live",
+          "fallbacks": []
         },
         {
           "id": "iptv-beatsradio-ar",
@@ -408,7 +423,8 @@
             "status": "hls_segmentos_verificados"
           },
           "sourceKey": "tv:BeatsRadio.ar",
-          "contentKind": "live"
+          "contentKind": "live",
+          "fallbacks": []
         },
         {
           "id": "iptv-bragadotv-ar",
@@ -422,7 +438,8 @@
             "status": "hls_segmentos_verificados"
           },
           "sourceKey": "tv:BragadoTV.ar",
-          "contentKind": "live"
+          "contentKind": "live",
+          "fallbacks": []
         },
         {
           "id": "iptv-bvc-ar",
@@ -436,7 +453,8 @@
             "status": "hls_segmentos_verificados"
           },
           "sourceKey": "tv:BVC.ar",
-          "contentKind": "live"
+          "contentKind": "live",
+          "fallbacks": []
         },
         {
           "id": "iptv-cableimagenarmstrong-ar",
@@ -450,7 +468,8 @@
             "status": "hls_segmentos_verificados"
           },
           "sourceKey": "tv:CableImagenArmstrong.ar",
-          "contentKind": "live"
+          "contentKind": "live",
+          "fallbacks": []
         },
         {
           "id": "iptv-cadena103tv-ar",
@@ -464,7 +483,8 @@
             "status": "hls_segmentos_verificados"
           },
           "sourceKey": "tv:Cadena103TV.ar",
-          "contentKind": "live"
+          "contentKind": "live",
+          "fallbacks": []
         },
         {
           "id": "iptv-canal10goya-ar",
@@ -478,7 +498,8 @@
             "status": "hls_segmentos_verificados"
           },
           "sourceKey": "tv:Canal10Goya.ar",
-          "contentKind": "live"
+          "contentKind": "live",
+          "fallbacks": []
         },
         {
           "id": "iptv-canal11delacosta-ar",
@@ -2829,7 +2850,8 @@
             "status": "hls_reproduccion_verificada"
           },
           "sourceKey": "tv:ESPNPremium.ar",
-          "contentKind": "live"
+          "contentKind": "live",
+          "fallbacks": []
         },
         {
           "id": "iptv-tycsportsfan-ar-deportes",
@@ -2843,7 +2865,8 @@
             "status": "hls_reproduccion_verificada"
           },
           "sourceKey": "tv:TyCSportsFan.ar",
-          "contentKind": "live"
+          "contentKind": "live",
+          "fallbacks": []
         },
         {
           "name": "ESPN",
