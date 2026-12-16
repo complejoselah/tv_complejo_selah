@@ -2790,7 +2790,7 @@
         {
           "name": "C5N - En vivo",
           "type": "youtube",
-          "url": "https://www.youtube.com/watch?v=rZtTUCxpPuI",
+          "url": "rZtTUCxpPuI",
           "icon": "assets/c5n.jpeg",
           "id": "c5n-en-vivo",
           "sourceKey": "catalog:noticias-ar:c5n-en-vivo",
@@ -2800,7 +2800,7 @@
         {
           "name": "Cronica - En vivo",
           "type": "youtube",
-          "url": "https://www.youtube.com/watch?v=hw4uHyct4vg",
+          "url": "hw4uHyct4vg",
           "icon": "assets/cronica.jpeg",
           "id": "cronica-en-vivo",
           "sourceKey": "catalog:noticias-ar:cronica-en-vivo",
@@ -2810,7 +2810,7 @@
         {
           "name": "LN+ - En vivo",
           "type": "youtube",
-          "url": "https://www.youtube.com/watch?v=FEWZjXJ7M0c",
+          "url": "FEWZjXJ7M0c",
           "icon": "assets/ln.jpg",
           "id": "ln-en-vivo",
           "sourceKey": "catalog:noticias-ar:ln-en-vivo",
@@ -2910,7 +2910,7 @@
         {
           "name": "NASA (YouTube oficial)",
           "type": "youtube",
-          "url": "sdqmf-ZuWJ4",
+          "url": "zY-ep8L9KGQ",
           "icon": "assets/nasa.jpeg",
           "id": "nasa-youtube-oficial",
           "sourceKey": "catalog:noticias-ar:nasa-youtube-oficial",
@@ -2960,7 +2960,7 @@
         {
           "name": "Chill out Music",
           "type": "youtube",
-          "url": "IKU4JoBO-3Y",
+          "url": "vXKTPvqgb9c",
           "icon": "assets/cafedelmar.jpg",
           "id": "chill-out-music",
           "sourceKey": "catalog:noticias-ar:chill-out-music",
@@ -3112,7 +3112,7 @@
         {
           "name": "Chill out Music",
           "type": "youtube",
-          "url": "IKU4JoBO-3Y",
+          "url": "vXKTPvqgb9c",
           "icon": "assets/cafedelmar.jpg",
           "id": "chill-out-music-musica-relax",
           "sourceKey": "catalog:musica-relax:chill-out-music-musica-relax",
